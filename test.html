@@ -1,46 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Family-friendly cafés & restaurants in Berlin | Fix My Diaper</title>
-
-  <meta name="description"
-    content="Discover family-friendly cafés, restaurants with play areas and free indoor spots for babies and toddlers in Berlin. Real reviews and local tips.">
-
+<head>  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Fix My Diaper</title>
+  <meta name="description" content="Learn about Fix My Diaper, a community-driven platform to find baby-friendly places with changing tables. Help other parents by submitting your favorite locations.">
+  <meta name="keywords" content="about Fix My Diaper, diaper changing, baby-friendly places, changing tables in Berlin, family cafes, diaper changing stations">
   <meta name="robots" content="index, follow">
-
-  <link rel="canonical"
-    href="https://fixmydiaper.com/family-friendly-cafes-restaurants-berlin.html">
-
-  <meta property="og:title"
-    content="Family-friendly cafés & restaurants in Berlin | Fix My Diaper">
-  <meta property="og:description"
-    content="Cafés with play areas, family-friendly restaurants and free indoor spots for kids in Berlin.">
-  <meta property="og:image"
-    content="https://fixmydiaper.com/images/logo.png">
-  <meta property="og:url"
-    content="https://fixmydiaper.com/family-friendly-cafes-restaurants-berlin.html">
+  <meta property="og:title" content="About Us | Fix My Diaper">
+  <meta property="og:description" content="Learn about Fix My Diaper, a community-driven platform to find baby-friendly places with changing tables. Help other parents by submitting your favorite locations.">
+  <meta property="og:image" content="https://fixmydiaper.com/images/logo.png">
+  <meta property="og:url" content="https://fixmydiaper.com/about">
   <meta property="og:type" content="website">
-
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title"
-    content="Family-friendly cafés & restaurants in Berlin | Fix My Diaper">
-  <meta name="twitter:description"
-    content="Discover cafés with play areas, family-friendly restaurants and free indoor spots for kids in Berlin.">
-  <meta name="twitter:image"
-    content="https://fixmydiaper.com/images/logo.png">
+  <meta name="twitter:title" content="About Us | Fix My Diaper">
+  <meta name="twitter:description" content="Learn about Fix My Diiper, a community-driven platform to find baby-friendly places with changing tables. Help other parents by submitting your favorite locations.">
+  <meta name="twitter:image" content="https://fixmydiaper.com/images/logo.png">
 
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JGYVLDZQTM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JGYVLDZQTM');
+  </script>
+  
   <link rel="icon" href="/images/favicon.ico" sizes="any">
-  <link rel="stylesheet" href="style.css">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
-    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
 
   <style>
-    /* ===== BASE: SAME AS INDEX ===== */
-
+    /* Base igual ao index */
     body {
       font-family: 'Inter', sans-serif;
       margin: 0;
@@ -54,21 +45,18 @@
       margin: 0 auto;
     }
 
-    /* ===== NAVIGATION ===== */
-
+    /* Nav igual ao index */
     nav {
       margin-bottom: 2rem;
       padding-top: 1rem;
       display: flex;
       align-items: center;
     }
-
     nav img {
       width: 30px;
       height: auto;
       margin-right: 30px;
     }
-
     nav a {
       margin-right: 20px;
       text-decoration: none;
@@ -76,337 +64,55 @@
       color: inherit;
     }
 
-    /* ===== HEADINGS: SAME AS INDEX ===== */
-
+    /* Títulos específicos para página de texto */
     h1 {
       font-size: 2rem;
-      margin: 0 0 0.5rem 0;
-      text-align: center;
+      margin: 0 0 0.75rem 0;
+      text-align: left;
       line-height: 1.2;
     }
 
     h2 {
-      font-size: 1.1rem;
-      font-weight: 400;
-      color: #666;
-      margin: 0 0 2rem 0;
-      text-align: center;
-      line-height: 1.4;
-    }
-
-    .section-title {
-      font-size: 1.3rem;
+      font-size: 1.2rem;
       font-weight: 600;
       color: #444;
-      text-align: center;
-      margin-top: 3rem;
-      margin-bottom: 0.75rem;
+      margin: 2.5rem 0 0.5rem 0;
+      text-align: left;
       line-height: 1.3;
     }
 
-    .section-subtitle {
-      font-size: 0.95rem;
-      color: #555;
-      text-align: center;
-      margin: 0 auto 1.5rem;
-      line-height: 1.5;
-      max-width: 760px;
-    }
-
-    /* ===== MANUAL LATEST ADDITION DATE ===== */
-
-    .latest-addition {
-      font-family: 'Inter', sans-serif;
-      font-size: 0.85rem;
-      font-weight: 400;
-      color: #777;
-      text-align: center;
-      line-height: 1.4;
-      margin: -1rem 0 1.75rem;
-    }
-
-    /* ===== SECTION SPACING ===== */
-
-    .home-section {
-      margin: 5rem 0 0;
-    }
-
-    .home-section > .section-title,
-    #faq > .section-title {
-      margin-top: 0;
-    }
-
-    /* ===== CARD GRID ===== */
-
-    .recent-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
-      margin-top: 1.2rem;
-      margin-bottom: 2rem;
-      padding: 0;
-    }
-
-    /* ===== STANDARD CARDS ===== */
-
-    .recent-card {
-      background: #fff;
-      border: 1px solid #eee;
-      border-radius: 12px;
-      padding: 0.75rem;
-      min-width: 0;
-      font-size: 0.9rem;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
-    }
-
-    /* ===== CONSISTENT PHOTO CONTAINERS ===== */
-
-    .recent-media,
-    .favorite-media {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      overflow: hidden;
-      border-radius: 8px;
-      background: #f6f6f6;
-    }
-
-    .recent-media {
-      margin-bottom: 0.5rem;
-    }
-
-    .favorite-media {
-      border-radius: 12px;
-    }
-
-    .recent-media img,
-    .favorite-media img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-    }
-
-    /* Only for The Playce until photo is available */
-
-    .photo-placeholder {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      height: 100%;
-      padding: 1rem;
-      box-sizing: border-box;
-      background: #f6f6f6;
-      color: #999;
-      font-size: 0.85rem;
-      text-align: center;
-    }
-
-    .recent-title {
+    p {
       font-size: 1rem;
-      font-weight: 600;
-      color: #333;
-      margin: 0.1rem 0 0.35rem;
-      line-height: 1.3;
-      text-align: left;
-    }
-
-    .recent-quote {
-      font-size: 0.85rem;
-      color: #555;
-      font-style: italic;
-      margin: 0.25rem 0 0.5rem;
-      text-align: left;
-      line-height: 1.4;
-    }
-
-    .recent-meta {
-      font-size: 0.8rem;
-      color: #777;
-      margin-top: 0.25rem;
-      line-height: 1.4;
-      text-align: left;
-    }
-
-    /* ===== FAVORITE PHOTOS ===== */
-
-    .favorites-grid {
-      margin-top: 0;
-    }
-
-    .favorite-photo {
-      min-width: 0;
-    }
-
-    /* Same typography as index newsletter note */
-
-    .favorite-name {
-      font-family: 'Inter', sans-serif;
-      font-size: 0.85rem;
-      font-weight: 400;
-      color: #555;
-      text-align: center;
-      margin-top: 0.65rem;
-      line-height: 1.4;
-    }
-
-    /* ===== YELLOW STAR BADGES ===== */
-
-    .fav-badge {
-      position: absolute;
-      top: 12px;
-      right: 12px;
-
-      width: 96px;
-      height: 96px;
-      padding: 15px;
-      box-sizing: border-box;
-
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-
-      background: #f5c518;
-      color: #333;
-
-      font-family: 'Inter', sans-serif;
-      font-size: 0.72rem;
-      font-weight: 600;
-      line-height: 1.1;
-      letter-spacing: 0;
-
-      clip-path: polygon(
-        50% 0%,
-        61% 13%,
-        76% 7%,
-        79% 24%,
-        94% 26%,
-        86% 40%,
-        100% 50%,
-        86% 60%,
-        94% 74%,
-        79% 76%,
-        76% 93%,
-        61% 87%,
-        50% 100%,
-        39% 87%,
-        24% 93%,
-        21% 76%,
-        6% 74%,
-        14% 60%,
-        0% 50%,
-        14% 40%,
-        6% 26%,
-        21% 24%,
-        24% 7%,
-        39% 13%
-      );
-
-      pointer-events: none;
-    }
-
-    /* ===== DESKTOP ===== */
-
-    @media (min-width: 768px) {
-      .recent-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 1.5rem;
-      }
-    }
-
-    /* ===== MOBILE ===== */
-
-    @media (max-width: 767px) {
-      .recent-media,
-      .favorite-media {
-        aspect-ratio: 4 / 5;
-      }
-    }
-
-    /* ========================================
-       BEEHIIV EBOOK SIGNUP
-       ======================================== */
-
-    .waitlist-wrap {
-      max-width: 720px;
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    .ebook-form-card {
-      width: 100%;
-      max-width: 440px;
-      margin: 0 auto;
-      padding: 1rem;
-      border: 1px solid #eee;
-      border-radius: 12px;
-      background: #fff;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-      box-sizing: border-box;
-    }
-
-    .ebook-beehiiv-embed {
-      width: 100%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .ebook-beehiiv-embed iframe {
-      display: block !important;
-      width: 100% !important;
-      max-width: 100% !important;
-      margin: 0 auto !important;
-      border: 0 !important;
-      border-radius: 8px !important;
-    }
-
-    .waitlist-note {
-      font-size: 0.85rem;
-      color: #777;
-      text-align: center;
-      margin-top: 1rem;
-      line-height: 1.4;
-    }
-
-    /* ===== FAQ: SAME AS INDEX ===== */
-
-    #faq {
-      margin-top: 5rem;
-    }
-
-    #faq p {
-      text-align: left;
-    }
-
-    .top5-explanation {
-      font-size: 0.85rem;
       color: #555;
       text-align: left;
-      margin-top: 1.2rem;
-      padding-bottom: 1rem;
-      border-bottom: 1px solid rgba(0,0,0,0.08);
-      line-height: 1.4;
+      margin-top: 0.5rem;
+      line-height: 1.6;
+      max-width: 800px;
     }
 
-    /* ===== FOOTER: SAME AS INDEX ===== */
+    p a {
+      color: #0070f3;
+      text-decoration: none;
+    }
+    p a:hover {
+      text-decoration: underline;
+    }
+
+    /* Lista de links (Medium) com um pouco de respiro */
+    .about-links p {
+      margin-bottom: 0.75rem;
+    }
 
     footer {
-      margin-top: 5rem;
+      margin-top: 3rem;
       text-align: center;
       font-size: 0.9rem;
       color: #777;
     }
-
     footer a {
       color: #0070f3;
       text-decoration: none;
     }
-
     footer a:hover {
       text-decoration: underline;
     }
@@ -415,562 +121,125 @@
       body {
         padding: 2rem;
       }
-
-      .home-section {
-        margin-top: 4rem;
-      }
-
-      #faq,
-      footer {
-        margin-top: 4rem;
+      p {
+        max-width: 100%;
       }
     }
   </style>
 </head>
-
 <body>
-<div class="page">
+  <div class="page">
+    <nav>
+      <img src="images/logo.png" alt="Fix My Diaper Logo">
+      <a href="https://fixmydiaper.com/">Map</a>
+      <a href="list">List</a>
+      <a href="submit">Submit</a>
+    </nav>
+    <h2>Helping families discover baby-friendly places</h2>
+    <p>
+      What started as a collaborative map of changing tables has grown into a local guide for parents looking for cafés, activities, hidden gems and places that truly welcome families.
+    </p>
+    <p>
+      Our interactive map is built together with the community and already includes 400+ changing tables with photos and reviews from parents across Berlin – and beyond.
+    </p>
 
-  <!-- NAVIGATION -->
-
-  <nav>
-    <img src="images/logo.png" alt="Fix My Diaper Logo">
-    <a href="https://fixmydiaper.com/">Map</a>
-    <a href="list">List</a>
-    <a href="submit">Submit</a>
-  </nav>
-
-  <main>
-
-    <!-- HERO -->
-
-    <h1>Family-friendly cafés & restaurants in Berlin</h1>
-
-    <h2>
-      Play areas, kid-friendly dining and free indoor spots for little ones.
-    </h2>
-
-    <!-- MANUAL DATE: update only the text when a new place is added -->
-    <p class="latest-addition">Latest addition: 23 November 2026</p>
-
-    <!-- TOP FAVORITES -->
-
-    <section aria-label="Our favorite places in Berlin">
-
-      <div class="recent-grid favorites-grid">
-
-        <!-- MARALOU -->
-
-        <div class="favorite-photo">
-          <div class="favorite-media">
-
-            <img
-              src="/images/family-friendly-berlin/maralou.jpeg"
-              alt="MaraLou café in Berlin"
-              loading="eager">
-
-            <div class="fav-badge" aria-label="Our favorite">
-              OUR<br>FAV
-            </div>
-
-          </div>
-
-          <p class="favorite-name">MaraLou</p>
-        </div>
-
-
-        <!-- VITO CAFÉ -->
-
-        <div class="favorite-photo">
-          <div class="favorite-media">
-
-            <img
-              src="/images/family-friendly-berlin/vito.jpeg"
-              alt="Vito Café in Berlin"
-              loading="eager">
-
-            <div class="fav-badge" aria-label="Our favorite">
-              OUR<br>FAV
-            </div>
-
-          </div>
-
-          <p class="favorite-name">Vito Café</p>
-        </div>
-
-
-        <!-- PUBLIX KANTINE -->
-
-        <div class="favorite-photo">
-          <div class="favorite-media">
-
-            <img
-              src="/images/family-friendly-berlin/publix.jpeg"
-              alt="Publix Kantine in Berlin"
-              loading="eager">
-
-            <div class="fav-badge" aria-label="Our favorite">
-              OUR<br>FAV
-            </div>
-
-          </div>
-
-          <p class="favorite-name">Publix Kantine</p>
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- CAFÉS WITH PLAY AREAS -->
-
-    <section class="home-section"
-             aria-labelledby="cafes-title">
-
-      <h2 class="section-title" id="cafes-title">
-        Cafés with play areas
-      </h2>
-
-      <p class="section-subtitle">
-        Coffee for you, playtime for them.
+    <h2>From one diaper change to a growing community</h2>
+    <div class="about-links">
+      <p>Fix My Diaper began after I became a mom in Berlin and realised how difficult it was to find reliable information about changing tables.</p>
+      <p>Instead of waiting for someone else to build a map or a list, I decided to create it myself.</p>
+      <p>
+        <a href="https://medium.com/@fernandapugliero/the-story-behind-fixmydiaper-part-1-how-github-ai-helped-me-do-it-148b0d6ab965" target="_blank" rel="noopener noreferrer">
+          Part 1: How GitHub &amp; AI Helped Me Do It
+        </a>
       </p>
-
-      <div class="recent-grid">
-
-        <!-- LE BROT -->
-
-        <article class="recent-card">
-
-          <div class="recent-media">
-            <img
-              src="/images/family-friendly-berlin/lebrot1.jpeg"
-              alt="Le Brot play area in Neukölln, Berlin"
-              loading="lazy">
-
-            <div class="fav-badge">
-              COZY<br>VIBES
-            </div>
-          </div>
-
-          <div class="recent-title">Le Brot</div>
-
-          <p class="recent-quote">
-            Both Le Brot locations in Neukölln have a small play
-            area. At the Nansenstraße location, there's a little
-            playhouse with removable parts, children's books and
-            a box full of toys. Perfect for enjoying a croissant
-            while your little one stays entertained.
-          </p>
-
-          <div class="recent-meta">
-            Neukölln, Berlin
-          </div>
-
-        </article>
-
-
-        <!-- KAP FRIDA -->
-
-        <article class="recent-card">
-
-          <div class="recent-media">
-            <img
-              src="/images/family-friendly-berlin/kapfrida.jpeg"
-              alt="Kap Frida play area in Halbinsel Stralau, Berlin"
-              loading="lazy">
-
-            <div class="fav-badge">
-              CUTE<br>PLAY
-            </div>
-          </div>
-
-          <div class="recent-title">Kap Frida</div>
-
-          <p class="recent-quote">
-            A two-level play area with lots of books and
-            building toys. The café is small, but the play
-            area is usually quiet on weekdays. There's room
-            to bring your stroller inside and park it safely.
-            And the changing table is absolutely wonderful!
-          </p>
-
-          <div class="recent-meta">
-            Halbinsel Stralau, Berlin
-          </div>
-
-        </article>
-
-
-        <!-- KIEZKIND BERLIN -->
-
-        <article class="recent-card">
-
-          <div class="recent-media">
-            <img
-              src="/images/family-friendly-berlin/kiezkind.jpeg"
-              alt="Kiezkind Berlin café with kids' sandpit"
-              loading="lazy">
-
-            <div class="fav-badge">
-              SAND<br>PLAY
-            </div>
-          </div>
-
-          <div class="recent-title">Kiezkind Berlin</div>
-
-          <p class="recent-quote">
-            One of the coolest cafés for kids in Berlin!
-            There's a large sandpit and toys scattered
-            throughout the café. In summer, Bobby Cars
-            are parked outside for little ones to ride.
-            No entrance fee – you only pay for what you order.
-          </p>
-
-          <div class="recent-meta">
-            Prenzlauer Berg, Berlin
-          </div>
-
-        </article>
-
-      </div>
-
-    </section>
-
-
-    <!-- FAMILY-FRIENDLY RESTAURANTS -->
-
-    <section class="home-section"
-             aria-labelledby="restaurants-title">
-
-      <h2 class="section-title" id="restaurants-title">
-        Family-friendly restaurants
-      </h2>
-
-      <p class="section-subtitle">
-        Good food, happy kids, less stress.
+      <p>
+        <a href="https://medium.com/@fernandapugliero/the-story-behind-fixmydiaper-part-2-okay-i-launched-it-now-what-1d6a66730980" target="_blank" rel="noopener noreferrer">
+          Part 2: Okay, I Launched It. Now What?
+        </a>
       </p>
-
-      <div class="recent-grid">
-
-        <!-- BLOCK HOUSE -->
-
-        <article class="recent-card">
-
-          <div class="recent-media">
-            <img
-              src="/images/family-friendly-berlin/blockhouse.jpeg"
-              alt="Block House in Friedrichshain, Berlin"
-              loading="lazy">
-
-            <div class="fav-badge">
-              KIDS<br>MENU
-            </div>
-          </div>
-
-          <div class="recent-title">Block House</div>
-
-          <p class="recent-quote">
-            This place really knows how to welcome families with
-            young children! There's space to park your stroller
-            next to the table, high chairs, a kids' menu, a
-            changing table and toys brought over by the staff.
-            Before you even order, your child gets crayons and
-            a colouring sheet. After the meal, there's often
-            another little surprise to take home, like a
-            teddy bear or a puzzle.
-          </p>
-
-          <div class="recent-meta">
-            Friedrichshain, Berlin
-          </div>
-
-        </article>
-
-
-        <!-- LUISENBRÄU -->
-
-        <article class="recent-card">
-
-          <div class="recent-media">
-            <img
-              src="/images/family-friendly-berlin/luisenbrau.jpeg"
-              alt="Luisenbräu in Charlottenburg, Berlin"
-              loading="lazy">
-
-            <div class="fav-badge">
-              LOVELY<br>STAFF
-            </div>
-          </div>
-
-          <div class="recent-title">Luisenbräu</div>
-
-          <p class="recent-quote">
-            A friend recommended this place, and she couldn't
-            stop talking about it! The food is delicious, the
-            portions are generous, and the staff is incredibly
-            welcoming. "I thought it would be a tourist trap,
-            but the quality surprised me. Our baby was asleep
-            when we arrived, and the staff started speaking
-            quietly so they wouldn't wake her. When she woke
-            up, they even played with her!" There's also a
-            pretty spacious kids' play area with lots of
-            toys, including a mini kitchen.
-          </p>
-
-          <div class="recent-meta">
-            Charlottenburg, Berlin
-          </div>
-
-        </article>
-
-
-        <!-- MANIFESTO -->
-
-        <article class="recent-card">
-
-          <div class="recent-media">
-            <img
-              src="/images/family-friendly-berlin/manifesto.jpeg"
-              alt="Manifesto at Potsdamer Platz, Berlin"
-              loading="lazy">
-
-            <div class="fav-badge">
-              BRAND<br>NEW
-            </div>
-          </div>
-
-          <div class="recent-title">Manifesto</div>
-
-          <p class="recent-quote">
-            Manifesto is a food court inside The Playce at Potsdamer Platz, with 14 restaurant options available. 
-            They recently reopened the play area (October 2026), located beneath the venue’s staircases – which 
-            serve as bleachers for those who want to eat, drink, or watch the big screen on site. A follower who 
-            lives nearby and is a regular, however, warns: “It gets really crowded really fast, and the age range for the 
-            toys is pretty narrow.” There is a changing table on site.
-
-          </p>
-
-          <div class="recent-meta">
-            Mitte, Berlin
-          </div>
-
-        </article>
-
-      </div>
-
-    </section>
-
-
-    <!-- FREE INDOOR SPOTS -->
-
-    <section class="home-section"
-             aria-labelledby="indoor-title">
-
-      <h2 class="section-title" id="indoor-title">
-        Free indoor spots for kids
-      </h2>
-
-      <p class="section-subtitle">
-        Rainy or cold? Free places for babies and toddlers.
+      <p>
+        <a href="https://medium.com/@fernandapugliero/the-story-behind-fixmydiaper-part-3-how-i-took-my-side-project-to-the-streets-literally-5b9d390e1617" target="_blank" rel="noopener noreferrer">
+          Part 3: How I Took My Side Project to the Streets (Literally)
+        </a>
       </p>
-
-      <div class="recent-grid">
-
-        <!-- HUMBOLDT FORUM -->
-
-        <article class="recent-card">
-
-          <div class="recent-media">
-            <img
-              src="/images/family-friendly-berlin/humboldt_forum.jpg"
-              alt="Humboldt Forum in Berlin"
-              loading="lazy">
-
-            <div class="fav-badge">
-              HIDDEN<br>GEM
-            </div>
-          </div>
-
-          <div class="recent-title">Humboldt Forum</div>
-
-          <p class="recent-quote">
-            Most people have no idea that the first floor of the Humboldt Forum hides workshop rooms filled with toys, books, games, and other discoveries for the little ones. The venue is open every day except Tuesdays. Even when there are no workshops, the hall remains open. It’s free and open to the public, this means, no pre-registration is required.
-          </p>
-
-          <div class="recent-meta">
-            Mitte, Berlin
-          </div>
-
-        </article>
-
-
-        <!-- SPORE -->
-
-        <article class="recent-card">
-
-          <div class="recent-media">
-            <img
-              src="/images/family-friendly-berlin/spore.jpeg"
-              alt="Spore in Berlin"
-              loading="lazy">
-
-            <div class="fav-badge">
-              CREATIVE<br>FUN
-            </div>
-          </div>
-
-          <div class="recent-title">Spore</div>
-
-          <p class="recent-quote">
-            The room called “Baustelle” allows children to express their creativity in its most basic form. There, materials that wouldn’t normally be classified as toys are used for playing, creating, and building. There are pipes, tennis balls, colorful ribbons, cellophane, wooden carts, baskets, and much more. It’s definitely worth a visit.
-          </p>
-
-          <div class="recent-meta">
-            Neukölln, Berlin
-          </div>
-
-        </article>
-
-
-        <!-- LUDOTHEK GLOBAL -->
-
-        <article class="recent-card">
-
-          <div class="recent-media">
-            <img
-              src="/images/family-friendly-berlin/ludothek.jpeg"
-              alt="Ludothek Global indoor play space in Berlin"
-              loading="lazy">
-
-            <div class="fav-badge">
-              GREAT<br>TOYS
-            </div>
-          </div>
-
-          <div class="recent-title">Ludothek Global</div>
-
-          <p class="recent-quote">
-            The coolest toys in the world, all gathered in one room. Maybe that’s the simplest way to describe what Ludothek is. Another way to put it: it’s like a library, but for toys. They have everything from classics to the latest releases. And the best part: kids can sign up and borrow toys, games, and stuffed animals. All for free.
-          </p>
-
-          <div class="recent-meta">
-            Neukölln, Berlin
-          </div>
-
-        </article>
-
-      </div>
-
-    </section>
-
-
-    <!-- ========================================
-         EBOOK WAITLIST + NEWSLETTER
-         ======================================== -->
-
-    <section class="home-section"
-             aria-labelledby="ebook-heading">
-
-      <h2 class="section-title" id="ebook-heading">
-        Berlin with a baby guide is coming! ❤️
-      </h2>
-
-      <p class="section-subtitle">
-        Get early access to our upcoming guide, a special
-        pre-launch offer and the Fix My Diaper newsletter –
-        with family-friendly finds, honest reviews and
-        practical tips.
+      <p>
+        <a href="https://medium.com/@fernandapugliero/the-story-behind-fixmydiaper-part-4-the-first-collab-we-never-forget-18a207be463e" target="_blank" rel="noopener noreferrer">
+          Part 4: The First Collab We Never Forget
+        </a>
       </p>
+    </div>
 
-      <div class="waitlist-wrap">
+    <h2>Privacy Policy (Datenschutz)</h2>
+    <p>
+      At Fix My Diaper, we are committed to protecting your privacy. This Privacy Policy outlines how we collect, use, 
+      and protect your personal data. We collect personal data such as location information when you submit a 
+      diaper-changing station. This data is used to improve the list of baby-friendly places and provide valuable 
+      resources for parents. We do not share your personal data with third parties unless required by law.
+    </p>
+    <p>
+      By using our website, you consent to the collection and use of your personal data as described in this policy. 
+      You have the right to access, correct, or delete your personal data at any time. For further information, 
+      please contact us.
+    </p>
 
-        <div class="ebook-form-card">
+    <!-- UPDATED: TERMS AND CONDITIONS -->
 
-          <div class="ebook-beehiiv-embed">
+    <h2>Terms and Conditions (AGB)</h2>
+    <p>
+      Fix My Diaper is an independent, community-driven guide designed to help parents and caregivers discover baby-friendly places, changing tables, cafés, activities and other family-friendly locations.
+    </p>
+    <p>
+      The information provided on this website is intended for general guidance. Opening hours, facilities, accessibility, prices and other details may change over time. We recommend confirming important information directly with each venue before visiting. Although we aim to provide useful and accurate information, we cannot guarantee that every listing or review is complete, accurate or up to date.
+    </p>
+    <p>
+      Some locations, reviews, photographs and recommendations are contributed by members of our community. When submitting content, you confirm that the information is accurate to the best of your knowledge and that you have the right to share any text or images provided. Please do not submit photographs of identifiable children or other individuals without the appropriate permissions.
+    </p>
+    <p>
+      Submitted information may be reviewed, edited for clarity or removed to maintain the quality and usefulness of the platform. Selected contributions may be published on Fix My Diaper where the necessary rights and permissions have been obtained. If you have concerns about published content or would like to request its removal, please contact us using the information in the Impressum below.
+    </p>
+    <p>
+      Fix My Diaper may update its content and these Terms and Conditions from time to time. Nothing in these terms excludes or limits any legal rights or liability that cannot lawfully be restricted under applicable law.
+    </p>
 
-            <script
-              async
-              src="https://subscribe-forms.beehiiv.com/v3/loader.js"
-              data-beehiiv-form="4678ec10-dcac-4b40-9545-881dc393fb1b">
-            </script>
+    <!-- UPDATED: IMPRESSUM -->
 
-          </div>
+    <h2>Impressum</h2>
+    <p>
+      Information pursuant to Section 5 of the German Digital Services Act (DDG).
+    </p>
+    <p>
+      Fernanda Pugliero<br>
+      Fix My Diaper<br>
+      [Street and house number]<br>
+      12059 Berlin<br>
+      Germany
+    </p>
+    <p>
+      Email: fixmydiaper[at]gmail.com
+    </p>
 
-        </div>
+    <h2>Building a more family-friendly world</h2>
+    <p>
+      Every submitted location helps another family. <a href="submit">Submit</a> yours now.
+    </p>
+    <p>
+      Thank you for being part of it.
+    </p>
 
-        <p class="waitlist-note">
-          Newsletter + ebook launch updates. No spam.
-          Unsubscribe anytime.
-        </p>
-
-      </div>
-
-    </section>
-
-
-    <!-- FAQ -->
-
-    <section id="faq">
-
-      <h2 class="section-title">
-        FAQ: Family-friendly places in Berlin
-      </h2>
-
-      <p class="top5-explanation">
-        <strong>Where can I find cafés with play areas in Berlin?</strong><br>
-        Look for Kindercafés or cafés with a Spielecke
-        (kids' play corner). Kiezkind Berlin, Kap Frida
-        and Le Brot are some great options to start with.
-      </p>
-
-      <p class="top5-explanation">
-        <strong>Are there family-friendly restaurants in Berlin?</strong><br>
-        Yes. Some restaurants offer high chairs, children's
-        menus, room for strollers and changing tables.
-        Check facilities at the specific location before visiting.
-      </p>
-
-      <p class="top5-explanation">
-        <strong>Where can I go with a toddler in Berlin on a rainy day?</strong><br>
-        Libraries, cultural spaces and family centres can
-        offer indoor activities for young children.
-        Check opening hours, admission conditions and
-        age suitability before visiting.
-      </p>
-
-      <p class="top5-explanation" style="border-bottom:none;">
-        <strong>Can I recommend a family-friendly place?</strong><br>
-        Yes! You can <a href="submit">submit a location</a>
-        and help other parents discover useful places
-        around Berlin.
-      </p>
-
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-
-  <footer>
-    <a href="about">About</a> |
-    <a href="newsletter">Newsletter</a> |
-    <a href="partnerships">Partnerships</a> |
-    <a href="https://www.instagram.com/fixmydiaper"
-       target="_blank" rel="noopener noreferrer">
-      Instagram
-    </a><br><br>
-
-    Made with ♥️ in Berlin<br>
-
-    Created by
-    <a href="https://fernandapugliero.com"
-       target="_blank"
-       rel="noopener noreferrer">
-      Fernanda Pugliero
-    </a> & son
-  </footer>
-
-</div>
+    <footer>
+      <a href="about">About</a> | 
+      <a href="newsletter">Newsletter</a> |
+      <a href="partnerships">Partnerships</a> |
+      <a href="https://www.instagram.com/fixmydiaper"
+   target="_blank"
+   rel="noopener noreferrer">
+  Instagram</a><br><br> 
+      Made with ♥️ in Berlin<br />
+      Created by <a href="https://fernandapugliero.com"
+   target="_blank"
+   rel="noopener noreferrer">
+  Fernanda Pugliero</a> & son
+    </footer>
+  </div>
 </body>
 </html>
