@@ -1,23 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>  
+<head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>About Us | Fix My Diaper</title>
-  <meta name="description" content="Learn about Fix My Diaper, a community-driven platform to find baby-friendly places with changing tables. Help other parents by submitting your favorite locations.">
-  <meta name="keywords" content="about Fix My Diaper, diaper changing, baby-friendly places, changing tables in Berlin, family cafes, diaper changing stations">
-  <meta name="robots" content="index, follow">
-  <meta property="og:title" content="About Us | Fix My Diaper">
-  <meta property="og:description" content="Learn about Fix My Diaper, a community-driven platform to find baby-friendly places with changing tables. Help other parents by submitting your favorite locations.">
-  <meta property="og:image" content="https://fixmydiaper.com/images/logo.png">
-  <meta property="og:url" content="https://fixmydiaper.com/about">
-  <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="About Us | Fix My Diaper">
-  <meta name="twitter:description" content="Learn about Fix My Diiper, a community-driven platform to find baby-friendly places with changing tables. Help other parents by submitting your favorite locations.">
-  <meta name="twitter:image" content="https://fixmydiaper.com/images/logo.png">
 
-  <!-- Google tag (gtag.js) -->
+  <title>Berlin with a baby, in your inbox. | Fix My Diaper Newsletter</title>
+
+  <meta name="description" content="A free newsletter about the places we explore, the things we try, and what life with kids in Berlin is really like.">
+
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fixmydiaper.com/newsletter">
+
+  <meta property="og:title" content="Berlin with a baby, in your inbox. | Fix My Diaper">
+  <meta property="og:description" content="A free newsletter about the places we explore, the things we try, and what life with kids in Berlin is really like.">
+  <meta property="og:image" content="https://fixmydiaper.com/images/logo.png">
+  <meta property="og:url" content="https://fixmydiaper.com/newsletter">
+  <meta property="og:type" content="website">
+
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JGYVLDZQTM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -25,13 +24,18 @@
     gtag('js', new Date());
     gtag('config', 'G-JGYVLDZQTM');
   </script>
-  
+
   <link rel="icon" href="/images/favicon.ico" sizes="any">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="/style.css" />
+
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
 
   <style>
-    /* Base igual ao index */
+
+    /* ========================================
+       ORIGINAL FMD STYLES
+       ======================================== */
+
     body {
       font-family: 'Inter', sans-serif;
       margin: 0;
@@ -45,18 +49,19 @@
       margin: 0 auto;
     }
 
-    /* Nav igual ao index */
     nav {
       margin-bottom: 2rem;
       padding-top: 1rem;
       display: flex;
       align-items: center;
     }
+
     nav img {
       width: 30px;
       height: auto;
       margin-right: 30px;
     }
+
     nav a {
       margin-right: 20px;
       text-decoration: none;
@@ -64,43 +69,185 @@
       color: inherit;
     }
 
-    /* Títulos específicos para página de texto */
     h1 {
       font-size: 2rem;
-      margin: 0 0 0.75rem 0;
-      text-align: left;
+      margin: 0 0 0.5rem 0;
+      text-align: center;
       line-height: 1.2;
     }
 
     h2 {
-      font-size: 1.2rem;
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: #666;
+      margin: 0 0 2rem 0;
+      text-align: center;
+      line-height: 1.4;
+    }
+
+    .newsletter-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .form-card {
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto 1rem auto;
+      padding: 1rem;
+      border: 1px solid #eee;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      box-sizing: border-box;
+    }
+
+    .beehiiv-embed {
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: visible;
+    }
+
+    .beehiiv-embed,
+    .beehiiv-embed *,
+    [data-beehiiv-form],
+    [data-beehiiv-form] * {
+      font-family: 'Inter', sans-serif !important;
+      box-sizing: border-box !important;
+    }
+
+    .beehiiv-embed iframe,
+    [data-beehiiv-form] iframe {
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 auto !important;
+      border: 0 !important;
+      border-radius: 8px !important;
+      display: block !important;
+    }
+
+    .beehiiv-embed form,
+    [data-beehiiv-form] form {
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 auto !important;
+      display: flex !important;
+      gap: 8px !important;
+      align-items: center !important;
+      justify-content: center !important;
+      flex-wrap: wrap !important;
+    }
+
+    .beehiiv-embed input,
+    .beehiiv-embed input[type="email"],
+    .beehiiv-embed input[type="text"],
+    [data-beehiiv-form] input,
+    [data-beehiiv-form] input[type="email"],
+    [data-beehiiv-form] input[type="text"] {
+      flex: 1 1 260px !important;
+      max-width: 420px !important;
+      height: 36px !important;
+      padding: 0 10px !important;
+      border: 1px solid #ddd !important;
+      border-radius: 8px !important;
+      font-size: 14px !important;
+      color: #333 !important;
+      background: #fff !important;
+      box-shadow: none !important;
+      outline: none !important;
+    }
+
+    .beehiiv-embed button,
+    .beehiiv-embed input[type="submit"],
+    [data-beehiiv-form] button,
+    [data-beehiiv-form] input[type="submit"] {
+      height: 36px !important;
+      padding: 0 12px !important;
+      border: 1px solid #ddd !important;
+      border-radius: 8px !important;
+      background: #f7f7f7 !important;
+      cursor: pointer !important;
+      font-size: 13px !important;
+      font-weight: 600 !important;
+      color: #333 !important;
+      box-shadow: none !important;
+      white-space: nowrap !important;
+    }
+
+    .beehiiv-embed button:hover,
+    .beehiiv-embed input[type="submit"]:hover,
+    [data-beehiiv-form] button:hover,
+    [data-beehiiv-form] input[type="submit"]:hover {
+      background: #efefef !important;
+    }
+
+    .reassurance {
+      text-align: center;
+      color: #777;
+      font-size: 0.85rem;
+      line-height: 1.4;
+      margin: 1rem auto 0 auto;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
       font-weight: 600;
       color: #444;
-      margin: 2.5rem 0 0.5rem 0;
-      text-align: left;
+      text-align: center;
+      margin-top: 3rem;
+      margin-bottom: 0.75rem;
       line-height: 1.3;
     }
 
-    p {
-      font-size: 1rem;
+    .section-subtitle {
+      font-size: 0.95rem;
       color: #555;
-      text-align: left;
-      margin-top: 0.5rem;
-      line-height: 1.6;
-      max-width: 800px;
+      text-align: center;
+      margin-top: 0;
+      margin-bottom: 1.5rem;
+      line-height: 1.5;
     }
 
-    p a {
-      color: #0070f3;
-      text-decoration: none;
-    }
-    p a:hover {
-      text-decoration: underline;
+    .guide-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      max-width: 860px;
+      margin: 0 auto;
     }
 
-    /* Lista de links (Medium) com um pouco de respiro */
-    .about-links p {
-      margin-bottom: 0.75rem;
+    .guide-card {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+
+    .guide-card strong {
+      display: block;
+      font-size: 0.95rem;
+      color: #333;
+      margin-bottom: 0.25rem;
+    }
+
+    .guide-card span {
+      display: block;
+      font-size: 0.85rem;
+      color: #666;
+      line-height: 1.4;
+    }
+
+    .footer-note {
+      margin-top: 3rem;
+      text-align: center;
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.5;
     }
 
     footer {
@@ -109,137 +256,720 @@
       font-size: 0.9rem;
       color: #777;
     }
+
     footer a {
       color: #0070f3;
       text-decoration: none;
     }
+
     footer a:hover {
       text-decoration: underline;
     }
 
-    @media (max-width: 768px) {
-      body {
-        padding: 2rem;
-      }
-      p {
-        max-width: 100%;
+    @media (min-width: 768px) {
+      .guide-grid {
+        grid-template-columns: repeat(5, 1fr);
       }
     }
+
+    @media (max-width: 480px) {
+      .form-card {
+        padding: 0.75rem;
+      }
+
+      .beehiiv-embed input,
+      .beehiiv-embed input[type="email"],
+      .beehiiv-embed input[type="text"],
+      [data-beehiiv-form] input,
+      [data-beehiiv-form] input[type="email"],
+      [data-beehiiv-form] input[type="text"] {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      .beehiiv-embed button,
+      .beehiiv-embed input[type="submit"],
+      [data-beehiiv-form] button,
+      [data-beehiiv-form] input[type="submit"] {
+        flex: 0 0 auto !important;
+        width: auto !important;
+      }
+    }
+
+
+    /* ========================================
+       EDITORIAL POINTS
+       ======================================== */
+
+    .editorial-section {
+      max-width: 720px;
+      margin: 5rem auto 0;
+    }
+
+    .editorial-points {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.8rem;
+      margin-top: 0;
+    }
+
+    .editorial-point {
+      border-top: 1px solid #e8e8e8;
+      padding-top: 1.1rem;
+    }
+
+    .editorial-point h3 {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #333;
+      line-height: 1.4;
+      margin: 0 0 0.5rem;
+    }
+
+    .editorial-point p {
+      font-size: 0.91rem;
+      line-height: 1.7;
+      color: #555;
+      margin: 0;
+    }
+
+    @media (min-width: 768px) {
+      .editorial-points {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 2rem;
+        row-gap: 2rem;
+      }
+    }
+
+
+    /* ========================================
+       SOFT STATEMENT
+       SAME STYLE AS PARTNERSHIPS
+       ======================================== */
+
+    .soft-statement {
+      margin: 5rem auto;
+      max-width: 920px;
+      text-align: center;
+    }
+
+    .soft-statement__inner {
+      border-top: 1px solid rgba(0,0,0,0.08);
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+      padding: 2rem 1rem;
+    }
+
+    .soft-statement p {
+      margin: 0 auto;
+      max-width: 720px;
+      font-size: 1.35rem;
+      line-height: 1.35;
+      color: #333;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    @media (max-width: 480px) {
+      .soft-statement p {
+        font-size: 1.15rem;
+      }
+    }
+
+
+    /* ========================================
+       NEWSLETTER PREVIEWS
+       NUMBERED CARDS
+       MOBILE FIRST
+       ======================================== */
+
+    .archive-section {
+      max-width: 1100px;
+      margin: 5rem auto 0;
+    }
+
+    .archive-section h2 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #333;
+      text-align: center;
+      line-height: 1.3;
+      margin: 0 0 0.75rem;
+    }
+
+    .archive-intro {
+      max-width: 650px;
+      margin: 0 auto 2.5rem;
+      color: #666;
+      text-align: center;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 3rem;
+      margin: 0 auto 2rem;
+    }
+
+    .preview-card {
+      min-width: 0;
+      background: #fff;
+      border: 1px solid #ececec;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* NUMBER + PROMISE */
+
+    .preview-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 1.25rem 1.15rem 1.5rem;
+      background: #fff;
+    }
+
+    .preview-number {
+      flex: 0 0 auto;
+      font-size: 1.15rem;
+      line-height: 1.3;
+      font-weight: 600;
+      color: #999;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .preview-copy {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .preview-copy h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.4;
+      color: #333;
+      margin: 0 0 0.5rem;
+    }
+
+    .preview-copy p {
+      font-size: 0.85rem;
+      line-height: 1.45;
+      color: #666;
+      margin: 0;
+    }
+
+    /* SCREENSHOTS */
+
+    .preview-media {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: #f7f7f7;
+      overflow: hidden;
+      border-top: 1px solid #eee;
+    }
+
+    .preview-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    /* OPINION SCREENSHOT
+       LESS ZOOM, MORE VISIBLE TEXT */
+
+    .preview-media--opinion {
+      padding: 1.1rem;
+      box-sizing: border-box;
+      background: #fff;
+    }
+
+    .preview-media--opinion img {
+      object-fit: contain;
+      object-position: center top;
+    }
+
+    /* MEME:
+       FULL SCREENSHOT, INCLUDING TEXT ABOVE */
+
+    .preview-media--meme {
+      aspect-ratio: auto;
+      background: #fff;
+    }
+
+    .preview-media--meme img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    /* ========================================
+       BOTTOM NEWSLETTER SIGNUP
+       ======================================== */
+
+    .bottom-signup {
+      max-width: 720px;
+      margin: 5rem auto 0;
+      text-align: center;
+    }
+
+    .bottom-signup h2 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #333;
+      text-align: center;
+      line-height: 1.3;
+      margin: 0 0 2rem;
+    }
+
+    /* ========================================
+       DESKTOP
+       ======================================== */
+
+    @media (min-width: 768px) {
+
+      .preview-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        column-gap: 1.5rem;
+        row-gap: 2.5rem;
+        align-items: start;
+      }
+
+      /* First row: three equal cards */
+
+      .preview-card {
+        grid-column: span 2;
+      }
+
+      /* Second row: two equal cards, centered */
+
+      .preview-card:nth-child(4) {
+        grid-column: 2 / span 2;
+      }
+
+      .preview-card:nth-child(5) {
+        grid-column: 4 / span 2;
+      }
+
+      .preview-media {
+        aspect-ratio: 3 / 4;
+      }
+
+      .preview-media--meme {
+        aspect-ratio: auto;
+      }
+
+    }
+
+    /* ========================================
+       MOBILE
+       ======================================== */
+
+    @media (max-width: 767px) {
+
+      .editorial-section,
+      .archive-section,
+      .bottom-signup {
+        margin-top: 3.5rem;
+      }
+
+      .preview-grid {
+        row-gap: 3rem;
+      }
+
+    }
+
   </style>
 </head>
+
 <body>
   <div class="page">
+
+    <!-- HEADER: ORIGINAL FMD NAVIGATION -->
+
     <nav>
-      <img src="images/logo.png" alt="Fix My Diaper Logo">
+      <img src="/images/logo.png" alt="Fix My Diaper Logo">
       <a href="https://fixmydiaper.com/">Map</a>
-      <a href="list">List</a>
-      <a href="submit">Submit</a>
+      <a href="/list">List</a>
+      <a href="/submit">Submit</a>
     </nav>
-    <h2>Helping families discover baby-friendly places</h2>
-    <p>
-      What started as a collaborative map of changing tables has grown into a local guide for parents looking for cafés, activities, hidden gems and places that truly welcome families.
-    </p>
-    <p>
-      Our interactive map is built together with the community and already includes 400+ changing tables with photos and reviews from parents across Berlin – and beyond.
-    </p>
 
-    <h2>From one diaper change to a growing community</h2>
-    <div class="about-links">
-      <p>Fix My Diaper began after I became a mom in Berlin and realised how difficult it was to find reliable information about changing tables.</p>
-      <p>Instead of waiting for someone else to build a map or a list, I decided to create it myself.</p>
-      <p>
-        <a href="https://medium.com/@fernandapugliero/the-story-behind-fixmydiaper-part-1-how-github-ai-helped-me-do-it-148b0d6ab965" target="_blank" rel="noopener noreferrer">
-          Part 1: How GitHub &amp; AI Helped Me Do It
-        </a>
-      </p>
-      <p>
-        <a href="https://medium.com/@fernandapugliero/the-story-behind-fixmydiaper-part-2-okay-i-launched-it-now-what-1d6a66730980" target="_blank" rel="noopener noreferrer">
-          Part 2: Okay, I Launched It. Now What?
-        </a>
-      </p>
-      <p>
-        <a href="https://medium.com/@fernandapugliero/the-story-behind-fixmydiaper-part-3-how-i-took-my-side-project-to-the-streets-literally-5b9d390e1617" target="_blank" rel="noopener noreferrer">
-          Part 3: How I Took My Side Project to the Streets (Literally)
-        </a>
-      </p>
-      <p>
-        <a href="https://medium.com/@fernandapugliero/the-story-behind-fixmydiaper-part-4-the-first-collab-we-never-forget-18a207be463e" target="_blank" rel="noopener noreferrer">
-          Part 4: The First Collab We Never Forget
-        </a>
-      </p>
-    </div>
+    <main>
 
-    <h2>Privacy Policy (Datenschutz)</h2>
-    <p>
-      At Fix My Diaper, we are committed to protecting your privacy. This Privacy Policy outlines how we collect, use, 
-      and protect your personal data. We collect personal data such as location information when you submit a 
-      diaper-changing station. This data is used to improve the list of baby-friendly places and provide valuable 
-      resources for parents. We do not share your personal data with third parties unless required by law.
-    </p>
-    <p>
-      By using our website, you consent to the collection and use of your personal data as described in this policy. 
-      You have the right to access, correct, or delete your personal data at any time. For further information, 
-      please contact us.
-    </p>
+      <!-- HERO -->
 
-    <!-- UPDATED: TERMS AND CONDITIONS -->
+      <h1>Berlin with a baby, in your inbox.</h1>
 
-    <h2>Terms and Conditions (AGB)</h2>
-    <p>
-      Fix My Diaper is an independent, community-driven guide designed to help parents and caregivers discover baby-friendly places, changing tables, cafés, activities and other family-friendly locations.
-    </p>
-    <p>
-      The information provided on this website is intended for general guidance. Opening hours, facilities, accessibility, prices and other details may change over time. We recommend confirming important information directly with each venue before visiting. Although we aim to provide useful and accurate information, we cannot guarantee that every listing or review is complete, accurate or up to date.
-    </p>
-    <p>
-      Some locations, reviews, photographs and recommendations are contributed by members of our community. When submitting content, you confirm that the information is accurate to the best of your knowledge and that you have the right to share any text or images provided. Please do not submit photographs of identifiable children or other individuals without the appropriate permissions.
-    </p>
-    <p>
-      Submitted information may be reviewed, edited for clarity or removed to maintain the quality and usefulness of the platform. Selected contributions may be published on Fix My Diaper where the necessary rights and permissions have been obtained. If you have concerns about published content or would like to request its removal, please contact us using the information in the Impressum below.
-    </p>
-    <p>
-      Fix My Diaper may update its content and these Terms and Conditions from time to time. Nothing in these terms excludes or limits any legal rights or liability that cannot lawfully be restricted under applicable law.
-    </p>
+      <h2>
+        A free newsletter about the places we explore, the things we try, and what life with kids in Berlin is really like.
+      </h2>
 
-    <!-- UPDATED: IMPRESSUM -->
 
-    <h2>Impressum</h2>
-    <p>
-      Information pursuant to Section 5 of the German Digital Services Act (DDG).
-    </p>
-    <p>
-      Fernanda Pugliero<br>
-      Fix My Diaper<br>
-      [Street and house number]<br>
-      12059 Berlin<br>
-      Germany
-    </p>
-    <p>
-      Email: fixmydiaper[at]gmail.com
-    </p>
+      <!-- NEWSLETTER SIGNUP -->
 
-    <h2>Building a more family-friendly world</h2>
-    <p>
-      Every submitted location helps another family. <a href="submit">Submit</a> yours now.
-    </p>
-    <p>
-      Thank you for being part of it.
-    </p>
+      <div class="newsletter-wrap">
+
+        <div class="form-card">
+          <div class="beehiiv-embed">
+
+            <script
+              async
+              src="https://subscribe-forms.beehiiv.com/v3/loader.js"
+              data-beehiiv-form="59aac14a-0203-4680-bd56-d26c6157a79f">
+            </script>
+
+          </div>
+        </div>
+
+        <p class="reassurance">
+          One or two emails a month. No spam.
+        </p>
+
+      </div>
+
+      <p class="reassurance">
+  Can't see the signup form?
+  <a href="https://fixmydiaper.beehiiv.com/">
+    Subscribe directly here.
+  </a>
+</p>
+
+
+      <!-- EDITORIAL POINTS -->
+
+      <section class="editorial-section" aria-label="Why subscribe">
+
+        <div class="editorial-points">
+
+          <div class="editorial-point">
+            <h3>Actually tried, not just bookmarked.</h3>
+
+            <p>
+              My son and I visit cafés, restaurants,
+              museums and playgrounds, and try classes
+              and services ourselves. I share what works
+              with a little one – and what doesn't.
+            </p>
+          </div>
+
+          <div class="editorial-point">
+            <h3>More than places to go.</h3>
+
+            <p>
+              I write about local trends, family life
+              in Berlin, and the decisions and policies
+              that affect children and parents.
+            </p>
+          </div>
+
+          <div class="editorial-point">
+            <h3>Tips from other Berlin parents.</h3>
+
+            <p>
+              Reader recommendations introduce us to
+              new neighbourhoods, local projects and
+              places we might otherwise miss.
+            </p>
+          </div>
+
+          <div class="editorial-point">
+            <h3>Beyond Berlin, too.</h3>
+
+            <p>
+              We travel with our little one and share
+              the discoveries, practical lessons and
+              experiences we pick up along the way.
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- SOFT STATEMENT -->
+
+      <section class="soft-statement">
+        <div class="soft-statement__inner">
+          <p>
+            A must-read for parents who want to make the most of Berlin with a baby.
+          </p>
+        </div>
+      </section>
+
+
+      <!-- ===================================
+           WHAT YOU'LL RECEIVE
+           =================================== -->
+
+      <section
+        class="archive-section"
+        aria-labelledby="newsletter-preview-title"
+      >
+
+        <h2 id="newsletter-preview-title">
+          What you'll receive
+        </h2>
+
+        <p class="archive-intro">
+          A little peek inside: real finds, useful tips,
+          honest opinions and a bit of humour about
+          parenting in Berlin.
+        </p>
+
+        <div class="preview-grid">
+
+
+          <!-- 01. EVENTS AND ACTIVITIES -->
+
+          <article class="preview-card">
+
+            <div class="preview-header">
+
+              <span class="preview-number" aria-hidden="true">
+                01
+              </span>
+
+              <div class="preview-copy">
+
+                <h3>What's happening</h3>
+
+                <p>
+                  Classes, events and seasonal ideas
+                  for your family calendar.
+                </p>
+
+              </div>
+
+            </div>
+
+            <div class="preview-media">
+
+              <img
+                src="/images/newsletter-preview-1.jpg"
+                alt="Newsletter excerpt about upcoming events and activities for Berlin families"
+                loading="lazy"
+              >
+
+            </div>
+
+          </article>
+
+
+          <!-- 02. PLACES WE'VE TRIED -->
+
+          <article class="preview-card">
+
+            <div class="preview-header">
+
+              <span class="preview-number" aria-hidden="true">
+                02
+              </span>
+
+              <div class="preview-copy">
+
+                <h3>Places we've actually tried</h3>
+
+                <p>
+                  Parks, cafés and outings worth
+                  discovering with kids.
+                </p>
+
+              </div>
+
+            </div>
+
+            <div class="preview-media">
+
+              <img
+                src="/images/newsletter-preview-2.jpg"
+                alt="Newsletter excerpt featuring a family outing to Britzer Garten"
+                loading="lazy"
+              >
+
+            </div>
+
+          </article>
+
+
+          <!-- 03. OPINIONS AND FAMILY LIFE -->
+
+          <article class="preview-card">
+
+            <div class="preview-header">
+
+              <span class="preview-number" aria-hidden="true">
+                03
+              </span>
+
+              <div class="preview-copy">
+
+                <h3>Beyond recommendations</h3>
+
+                <p>
+                  Opinions, surveys and questions
+                  about family life in Berlin.
+                </p>
+
+              </div>
+
+            </div>
+
+            <div class="preview-media preview-media--opinion">
+
+              <img
+                src="/images/newsletter-preview-3.jpg"
+                alt="Newsletter excerpt discussing family-friendly restaurants and the experience of Berlin parents"
+                loading="lazy"
+              >
+
+            </div>
+
+          </article>
+
+
+          <!-- 04. TIPS FROM OTHER PARENTS -->
+
+          <article class="preview-card">
+
+            <div class="preview-header">
+
+              <span class="preview-number" aria-hidden="true">
+                04
+              </span>
+
+              <div class="preview-copy">
+
+                <h3>Tips from other parents</h3>
+
+                <p>
+                  Local discoveries and practical
+                  details you might miss.
+                </p>
+
+              </div>
+
+            </div>
+
+            <div class="preview-media">
+
+              <img
+                src="/images/newsletter-preview-4.jpg"
+                alt="Newsletter excerpt with recommendations about Kap Frida and cafés in Stralau"
+                loading="lazy"
+              >
+
+            </div>
+
+          </article>
+
+
+          <!-- 05. HUMOUR AND PERSONALITY -->
+
+          <article class="preview-card">
+
+            <div class="preview-header">
+
+              <span class="preview-number" aria-hidden="true">
+                05
+              </span>
+
+              <div class="preview-copy">
+
+                <h3>A little humour, too</h3>
+
+                <p>
+                  Because parenting in Berlin
+                  has its funny moments.
+                </p>
+
+              </div>
+
+            </div>
+
+            <div class="preview-media preview-media--meme">
+
+              <img
+                src="/images/newsletter-preview-5.jpg"
+                alt="Complete One last thing newsletter excerpt about La Maison, followed by a humorous parenting meme"
+                loading="lazy"
+              >
+
+            </div>
+
+          </article>
+
+
+        </div>
+
+      </section>
+
+
+      <!-- ===================================
+           BOTTOM NEWSLETTER SIGNUP
+           =================================== -->
+
+      <section
+        class="bottom-signup"
+        aria-labelledby="bottom-signup-title"
+      >
+
+        <h2 id="bottom-signup-title">
+          Get on the list now 👇
+        </h2>
+
+        <div class="newsletter-wrap">
+
+          <div class="form-card">
+
+            <div class="beehiiv-embed">
+
+              <script
+                async
+                src="https://subscribe-forms.beehiiv.com/v3/loader.js"
+                data-beehiiv-form="59aac14a-0203-4680-bd56-d26c6157a79f">
+              </script>
+
+            </div>
+
+          </div>
+
+          <p class="reassurance">
+            One or two emails a month. No spam.
+          </p>
+
+        </div>
+
+      </section>
+
+      <p class="reassurance">
+  Can't see the signup form?
+  <a href="https://fixmydiaper.beehiiv.com/">
+    Subscribe directly here.
+  </a>
+</p>
+
+    </main>
+
+
 
     <footer>
-      <a href="about">About</a> | 
-      <a href="newsletter">Newsletter</a> |
-      <a href="partnerships">Partnerships</a> |
-      <a href="https://www.instagram.com/fixmydiaper"
-   target="_blank"
-   rel="noopener noreferrer">
-  Instagram</a><br><br> 
       Made with ♥️ in Berlin<br />
-      Created by <a href="https://fernandapugliero.com"
-   target="_blank"
-   rel="noopener noreferrer">
-  Fernanda Pugliero</a> & son
+      Created by
+      <a
+        href="https://fernandapugliero.com"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Fernanda Pugliero</a> & son
     </footer>
+
   </div>
 </body>
 </html>
