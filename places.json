@@ -239,8 +239,8 @@
     "neighborhood": "Neukölln",
     "address": "Briesestraße 13, 12053",
     "google_maps_url": "",
-    "latitude": 52.4778318,
-    "longitude": 13.4342329,
+    "latitude": 52.47826,
+    "longitude": 13.4377854,
     "type": "Institution",
     "changing_table_location": [
       "hallway"
@@ -280,8 +280,8 @@
     "neighborhood": "",
     "address": "Theatinerstraße 15, 80333 München-Altstadt-Lehel",
     "google_maps_url": "",
-    "latitude": 48.1407481,
-    "longitude": 11.5755283,
+    "latitude": 48.1406128,
+    "longitude": 11.5750208,
     "type": "Mall",
     "changing_table_location": [
       "wheelchair restroom"
@@ -354,8 +354,8 @@
     "neighborhood": "Mitte",
     "address": "Spandauer Str. 4, 10178",
     "google_maps_url": "https://www.google.com/maps/place/Nordsee/@52.5205413,13.4023391,17z/data=!3m2!4b1!5s0x47a851dfe8cbf03b:0x429e0a4df4a1358a!4m6!3m5!1s0x47a851dfc29f230d:0x2f346443096a4d8b!8m2!3d52.5205381!4d13.404914!16s%2Fg%2F1tdn7pym?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
-    "latitude": 52.5204075,
-    "longitude": 13.4049136,
+    "latitude": 52.5209499,
+    "longitude": 13.4041015,
     "type": "Restaurant",
     "changing_table_location": [
       "women's restroom"
@@ -632,8 +632,8 @@
     "neighborhood": "Friedrichshain",
     "address": "Auerstraße 47/49, 10249 Berlin",
     "google_maps_url": "",
-    "latitude": 52.520235,
-    "longitude": 13.4452922,
+    "latitude": 52.5212924,
+    "longitude": 13.4464403,
     "type": "Café",
     "changing_table_location": [
       "mixed restroom"
@@ -966,8 +966,8 @@
     "neighborhood": "Mitte",
     "address": "Alte Schönhauser Str. 44, 10119",
     "google_maps_url": "",
-    "latitude": 52.5265091,
-    "longitude": 13.4078278,
+    "latitude": 52.5264249,
+    "longitude": 13.4076746,
     "type": "Restaurant",
     "changing_table_location": [
       "wheelchair restroom"
@@ -1047,8 +1047,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Rykestr. 39, 10405 Berlin",
     "google_maps_url": "",
-    "latitude": 52.537554,
-    "longitude": 13.4211665,
+    "latitude": 52.5376526,
+    "longitude": 13.4212143,
     "type": "Restaurant",
     "changing_table_location": [
       "wheelchair restroom"
@@ -1162,8 +1162,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Kollwitzstraße 88, 10435 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5383866,
-    "longitude": 13.4206475,
+    "latitude": 52.5383545,
+    "longitude": 13.420594,
     "type": "Café",
     "changing_table_location": [
       "women's restroom"
@@ -1198,8 +1198,8 @@
     "neighborhood": "",
     "address": "Weserstr. 191, 12045 Berlin",
     "google_maps_url": "",
-    "latitude": 52.4864352,
-    "longitude": 13.4347927,
+    "latitude": 52.48647,
+    "longitude": 13.4346547,
     "type": "Restaurant",
     "changing_table_location": [
       "mixed restroom"
@@ -1280,8 +1280,8 @@
     "neighborhood": "Mitte",
     "address": "Spreeufer 4, 10178 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5165146,
-    "longitude": 13.4053974,
+    "latitude": 52.5165387,
+    "longitude": 13.4051496,
     "type": "Restaurant",
     "changing_table_location": [
       "women's restroom"
@@ -1742,8 +1742,8 @@
     "neighborhood": "",
     "address": "22 Rue de Sèvres, 75007 Paris, France",
     "google_maps_url": "https://www.google.com/maps/place/Le+Bon+Marche+Rive+Gauche+ft.+Levi%E2%80%99s%C2%AE+Vintage+Clothing/@48.8507814,2.3225345,17z/data=!3m2!4b1!5s0x47e671d39d6ac6a5:0xc7ba804bc366beaa!4m6!3m5!1s0x47e671203e7ef237:0x5c9c394be580f8bb!8m2!3d48.8507779!4d2.3251094!16s%2Fg%2F11rc9pfw3h?entry=ttu&g_ep=EgoyMDI2MTAxOS4wIKXMDSoASAFQAw%3D%3D",
-    "latitude": 48.8487516,
-    "longitude": 2.3211819,
+    "latitude": 48.8476599,
+    "longitude": 2.3188781,
     "type": "Mall",
     "changing_table_location": [
       "wheelchair restroom"
@@ -2073,8 +2073,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Kollwitzstrasse 66, 10435",
     "google_maps_url": "https://www.google.com/maps/place/Restaurant+Tsomi/@52.5360994,13.415568,17z/data=!3m2!4b1!5s0x47a84e03d56459af:0xde52e4bc7eef2645!4m6!3m5!1s0x47a84fe1ee7d2fa1:0x7f985f7ad1735b51!8m2!3d52.5360962!4d13.4181429!16s%2Fg%2F11q4dl2n5c?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
-    "latitude": 52.5361162,
-    "longitude": 13.4181346,
+    "latitude": 52.5361495,
+    "longitude": 13.4181581,
     "type": "Restaurant",
     "changing_table_location": [
       "dedicated room"
@@ -2183,8 +2183,8 @@
     "neighborhood": "Friedrichshain",
     "address": "Frankfurter Allee 57, 10247 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5148054,
-    "longitude": 13.4657155,
+    "latitude": 52.5148233,
+    "longitude": 13.465678,
     "type": "Store",
     "changing_table_location": [],
     "supplies_available": [
@@ -2224,8 +2224,8 @@
     "neighborhood": "Charlottenburg-Wilmersdorf",
     "address": "Savignypl. 6, 10623 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5066774,
-    "longitude": 13.322114,
+    "latitude": 52.5065667,
+    "longitude": 13.3222177,
     "type": "Restaurant",
     "changing_table_location": [
       "wheelchair restroom"
@@ -2341,8 +2341,8 @@
     "neighborhood": "Mitte",
     "address": "Perleberger Str. 47, 10559 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5308477,
-    "longitude": 13.3478925,
+    "latitude": 52.5308439,
+    "longitude": 13.3477391,
     "type": "Café",
     "changing_table_location": [
       "mixed restroom"
@@ -2451,8 +2451,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Winsstraße 17, 10405 Berlin",
     "google_maps_url": "https://www.google.com/maps/place/BOLIVIANA+-+Die+Seele+Boliviens+-/@52.5335351,13.4231295,17z/data=!3m1!4b1!4m6!3m5!1s0x47a84ff1b48eaeb9:0x641ea795f691d51e!8m2!3d52.5335319!4d13.4257044!16s%2Fg%2F11rxndnxr_?entry=ttu&g_ep=EgoyMDI2MDkxNi4wIKXMDSoASAFQAw%3D%3D",
-    "latitude": 52.5336506,
-    "longitude": 13.4253049,
+    "latitude": 52.5336915,
+    "longitude": 13.4253726,
     "type": "Café",
     "changing_table_location": [],
     "supplies_available": [],
@@ -2485,8 +2485,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Winsstraße 9, 10405 Berlin",
     "google_maps_url": "https://www.google.com/maps/place/BOMA.+Berlin/@52.5365604,13.3668198,14z/data=!4m10!1m2!2m1!1sBOMA+Cafe+berlin!3m6!1s0x47a84f1e67fdddd3:0xbcee67d51e258107!8m2!3d52.5321544!4d13.4240148!15sChBCT01BIENhZmUgYmVybGluWhIiEGJvbWEgY2FmZSBiZXJsaW6SAQtldmVudF92ZW51ZZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyNUZOVkZzT0RWTlZWWnBXVzFrVjFsV1NqTlRNRkpSV1d3NGVVNVhZeEFC4AEA-gEECF0QOw!16s%2Fg%2F11n3qm2z8z?entry=ttu&g_ep=EgoyMDI2MDkxNi4wIKXMDSoASAFQAw%3D%3D",
-    "latitude": 52.5322134,
-    "longitude": 13.424032,
+    "latitude": 52.5321701,
+    "longitude": 13.4240003,
     "type": "Café",
     "changing_table_location": [],
     "supplies_available": [],
@@ -3579,8 +3579,8 @@
     "neighborhood": "Tempelhof-Schöneberg",
     "address": "Goltzstraße 23, 10781 Berlin",
     "google_maps_url": "",
-    "latitude": 52.4945858,
-    "longitude": 13.3541633,
+    "latitude": 52.4944658,
+    "longitude": 13.3541055,
     "type": "Café",
     "changing_table_location": [
       "hallway"
@@ -3784,8 +3784,8 @@
     "neighborhood": "Friedrichshain",
     "address": "Revaler Str. 9, 10245 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5083609,
-    "longitude": 13.4530076,
+    "latitude": 52.5082607,
+    "longitude": 13.4533632,
     "type": "Café",
     "changing_table_location": [
       "women's restroom"
@@ -4683,8 +4683,8 @@
     "neighborhood": "Kreuzberg",
     "address": "Urbanstraße 21, 10961",
     "google_maps_url": "",
-    "latitude": 52.4930082,
-    "longitude": 13.407635,
+    "latitude": 52.4929721,
+    "longitude": 13.4075946,
     "type": "Institution",
     "changing_table_location": [
       "dedicated room"
@@ -4963,8 +4963,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Schönhauser Allee 36-39, 10435 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5387764,
-    "longitude": 13.4127688,
+    "latitude": 52.5385323,
+    "longitude": 13.4140365,
     "type": "Supermarket",
     "changing_table_location": [
       "hallway"
@@ -5003,8 +5003,8 @@
     "neighborhood": "Mitte",
     "address": "Brückenstraße 13, 10179 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5121318,
-    "longitude": 13.4169088,
+    "latitude": 52.5120297,
+    "longitude": 13.4168336,
     "type": "Restaurant",
     "changing_table_location": [
       "wheelchair restroom"
@@ -5392,8 +5392,8 @@
     "neighborhood": "Charlottenburg-Wilmersdorf",
     "address": "Budapester Str. 38, 10787 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5054041,
-    "longitude": 13.3373148,
+    "latitude": 52.5057233,
+    "longitude": 13.335549,
     "type": "Mall",
     "changing_table_location": [
       "mixed restroom"
@@ -5432,8 +5432,8 @@
     "neighborhood": "Neukölln",
     "address": "Fontanestraße 32, 12049",
     "google_maps_url": "",
-    "latitude": 52.4817319,
-    "longitude": 13.4212137,
+    "latitude": 52.4818162,
+    "longitude": 13.4212116,
     "type": "Café",
     "changing_table_location": [
       "women's restroom"
@@ -5793,8 +5793,8 @@
     "neighborhood": "Treptow-Köpenick",
     "address": "Harzer Str. 119, 12435",
     "google_maps_url": "",
-    "latitude": 52.4896324,
-    "longitude": 13.4404265,
+    "latitude": 52.4894996,
+    "longitude": 13.4405143,
     "type": "Restaurant",
     "changing_table_location": [
       "women's restroom"
@@ -5872,9 +5872,9 @@
     "country": "Spain",
     "neighborhood": "",
     "address": "C. Cam. Viejo de Vélez, 16, 29700 Vélez-Málaga, Málaga, Spain",
-    "google_maps_url": "",
-    "latitude": null,
-    "longitude": null,
+    "google_maps_url": "https://www.google.com/maps/place/El+Horno+V%C3%A9lez-M%C3%A1laga/@36.7692582,-4.1115394,17z/data=!3m1!4b1!4m6!3m5!1s0xd72470d72c98b85:0x1558ecc1012e9fda!8m2!3d36.769254!4d-4.1066685!16s%2Fg%2F11sv6s4b32?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": 36.7692582,
+    "longitude": -4.1115394,
     "type": "Restaurant",
     "changing_table_location": [
       "hallway"
@@ -5947,8 +5947,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Schönhauser Allee 140a, 10437",
     "google_maps_url": "",
-    "latitude": 52.5420954,
-    "longitude": 13.4120455,
+    "latitude": 52.5485365,
+    "longitude": 13.4133854,
     "type": "Café",
     "changing_table_location": [
       "wheelchair restroom"
@@ -5987,8 +5987,8 @@
     "neighborhood": "Neukölln",
     "address": " Richardstraße 103, 12043",
     "google_maps_url": "",
-    "latitude": 52.477582,
-    "longitude": 13.4404491,
+    "latitude": 52.4775841,
+    "longitude": 13.4404169,
     "type": "Café",
     "changing_table_location": [
       "men's restroom"
@@ -6142,8 +6142,8 @@
     "neighborhood": "",
     "address": "1 HarbourFront Walk, Singapur 098585",
     "google_maps_url": "https://www.google.com/maps/place/1+HarbourFront+Walk,+VivoCity,+Singapore+098585/@1.2647139,103.8205909,17z/data=!3m2!4b1!5s0x31da19589a627ead:0xfd38f5ec90da9d74!4m6!3m5!1s0x31da195894a831c3:0x7baf77b94384383f!8m2!3d1.2647139!4d103.8231658!16s%2Fg%2F11bw4nmhnl?entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D",
-    "latitude": 1.2644601,
-    "longitude": 103.8225384,
+    "latitude": 1.2645912,
+    "longitude": 103.8210569,
     "type": "Mall",
     "changing_table_location": [
       "women's restroom"
@@ -6333,8 +6333,8 @@
     "neighborhood": "Kreuzberg",
     "address": "Admiralstraße 36-37, 10999",
     "google_maps_url": "",
-    "latitude": 52.4954697,
-    "longitude": 13.4151243,
+    "latitude": 52.4977528,
+    "longitude": 13.4167884,
     "type": "Restaurant",
     "changing_table_location": [
       "women's restroom"
@@ -6373,8 +6373,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Goethestraße 3, 10409",
     "google_maps_url": "",
-    "latitude": 52.5504889,
-    "longitude": 13.4341753,
+    "latitude": 52.5505286,
+    "longitude": 13.4342755,
     "type": "Store",
     "changing_table_location": [
       "hallway"
@@ -6807,8 +6807,8 @@
     "neighborhood": "",
     "address": "Rua João Corrêa 1011, 95650-000",
     "google_maps_url": "",
-    "latitude": -29.5737993,
-    "longitude": -50.7866182,
+    "latitude": -29.5735787,
+    "longitude": -50.7897353,
     "type": "Restaurant",
     "changing_table_location": [
       "women's restroom"
@@ -6931,9 +6931,9 @@
     "country": "Brazil",
     "neighborhood": "",
     "address": "Rua Arnaldo Port 1211, 95660-000",
-    "google_maps_url": "",
-    "latitude": null,
-    "longitude": null,
+    "google_maps_url": "https://www.google.com/maps/place/Chagdud+Gonpa+Khadro+Ling+Buddhist+Temple/@-29.4919413,-50.7430232,17z/data=!3m1!4b1!4m6!3m5!1s0x951924e3e62ee177:0x2c76fe743d69fe51!8m2!3d-29.491946!4d-50.7404483!16s%2Fg%2F1td4944c?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": -29.4919413,
+    "longitude": -50.7430232,
     "type": "Institution",
     "changing_table_location": [
       "women's restroom"
@@ -7920,8 +7920,8 @@
     "neighborhood": "",
     "address": "Schloßstraße 10, 12163 Berlin",
     "google_maps_url": "",
-    "latitude": 52.4624892,
-    "longitude": 13.3241274,
+    "latitude": 52.4627571,
+    "longitude": 13.3240444,
     "type": "Mall",
     "changing_table_location": [
       "hallway"
@@ -8048,8 +8048,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Gleimstraße 20a, 10437 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5472555,
-    "longitude": 13.4098839,
+    "latitude": 52.5472673,
+    "longitude": 13.4099874,
     "type": "Bakery",
     "changing_table_location": [
       "hallway"
@@ -8202,8 +8202,8 @@
     "neighborhood": "Kreuzberg",
     "address": "Falckensteinstraße 33, 10997",
     "google_maps_url": "",
-    "latitude": 52.49789,
-    "longitude": 13.4418722,
+    "latitude": 52.4979289,
+    "longitude": 13.4418972,
     "type": "Café",
     "changing_table_location": [
       "mixed restroom"
@@ -8729,8 +8729,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Schwedter Str. 79, 10437 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5477466,
-    "longitude": 13.4010651,
+    "latitude": 52.5476464,
+    "longitude": 13.4011426,
     "type": "Café",
     "changing_table_location": [
       "mixed restroom"
@@ -8809,10 +8809,10 @@
     "city": "Palotina",
     "country": "Brazil",
     "neighborhood": "",
-    "address": "P577+X4 Centro, Palotina - PR, Brasil",
-    "google_maps_url": "",
-    "latitude": null,
-    "longitude": null,
+    "address": "R. Ipiranga, 1230 - Centro, Palotina - PR, 85950-011",
+    "google_maps_url": "https://www.google.com/maps/place/Esta%C3%A7%C3%A3o+Restaurante/@-24.2851599,-53.8396799,17z/data=!3m1!4b1!4m6!3m5!1s0x94f36f06ad8ad3fd:0x7bb659ccabb7a6aa!8m2!3d-24.2851648!4d-53.837105!16s%2Fg%2F11grv4xwhh?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": -24.286117,
+    "longitude": -53.8421279,
     "type": "Restaurant",
     "changing_table_location": [
       "women's restroom"
@@ -8964,8 +8964,8 @@
     "neighborhood": "",
     "address": "Hermsdorfer Str. 4, 99099",
     "google_maps_url": "",
-    "latitude": 50.9705387,
-    "longitude": 11.060806,
+    "latitude": 50.9711401,
+    "longitude": 11.0592765,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -9008,8 +9008,8 @@
     "neighborhood": "",
     "address": "Hermsdorfer Str. 4, 99099",
     "google_maps_url": "",
-    "latitude": 50.9705387,
-    "longitude": 11.060806,
+    "latitude": 50.9711401,
+    "longitude": 11.0592765,
     "type": "Mall",
     "changing_table_location": [
       "dedicated room"
@@ -9401,8 +9401,8 @@
     "neighborhood": "Charlottenburg-Wilmersdorf",
     "address": "Hardenbergpl. 11, 10623 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5076167,
-    "longitude": 13.3328159,
+    "latitude": 52.5080757,
+    "longitude": 13.3333329,
     "type": "Public toilet",
     "changing_table_location": [
       "wheelchair restroom"
@@ -9776,9 +9776,9 @@
     "country": "Portugal",
     "neighborhood": "",
     "address": "R. de Santa Catarina 312 a 350, 4000-443",
-    "google_maps_url": "",
-    "latitude": null,
-    "longitude": null,
+    "google_maps_url": "https://www.google.com/maps/place/ViaCatarina+Shopping/@41.1489482,-8.6083417,17z/data=!3m2!4b1!5s0xd2464e54dafa873:0xbfc94201f26cf877!4m6!3m5!1s0xd2464e5570d5d9f:0xfe7a8cdf87546d13!8m2!3d41.1489442!4d-8.6057668!16s%2Fg%2F11_rczdf4?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": 41.1489482,
+    "longitude": -8.6083417,
     "type": "Mall",
     "changing_table_location": [
       "women's restroom",
@@ -9821,9 +9821,9 @@
     "country": "Portugal",
     "neighborhood": "",
     "address": "Pedras Rubras, 4470-558 Vila Nova da Telha, Portugal",
-    "google_maps_url": "",
-    "latitude": null,
-    "longitude": null,
+    "google_maps_url": "https://www.google.com/maps/place/Francisco+S%C3%A1+Carneiro+Airport/@41.2474032,-8.6832387,17z/data=!3m1!4b1!4m6!3m5!1s0xd246f64614a2bad:0x151a578a6d6039d1!8m2!3d41.2473992!4d-8.6806638!16zL20vMDlwXzYw?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": 41.2474032,
+    "longitude": -8.6832387,
     "type": "Airport",
     "changing_table_location": [
       "wheelchair restroom",
@@ -10078,8 +10078,8 @@
     "neighborhood": "",
     "address": "R. Formosa 322, 4000-248",
     "google_maps_url": "",
-    "latitude": 41.1484236,
-    "longitude": -8.6067085,
+    "latitude": 41.1490219,
+    "longitude": -8.6087847,
     "type": "Food court",
     "changing_table_location": [
       "women's restroom",
@@ -10159,9 +10159,9 @@
     "country": "Portugal",
     "neighborhood": "",
     "address": "R. dos Heróis e dos Mártires de Angola 49, 4000-285 Porto, Portugal",
-    "google_maps_url": "",
-    "latitude": null,
-    "longitude": null,
+    "google_maps_url": "https://www.google.com/maps/place/Trinity+Porto/@41.1513276,-8.6133577,17z/data=!3m1!4b1!4m6!3m5!1s0xd2464fc810efc6f:0x9dba4f16858da350!8m2!3d41.1513236!4d-8.6107828!16s%2Fg%2F11cjg4yq7g?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": 41.1513276,
+    "longitude": -8.6133577,
     "type": "Mall",
     "changing_table_location": [
       "dedicated room"
@@ -10453,8 +10453,8 @@
     "neighborhood": "Neukölln",
     "address": "Karl-Marx-Straße 101, 12043",
     "google_maps_url": "",
-    "latitude": 52.4795552,
-    "longitude": 13.4382367,
+    "latitude": 52.4794281,
+    "longitude": 13.4375784,
     "type": "Food court",
     "changing_table_location": [
       "wheelchair restroom"
@@ -10530,8 +10530,8 @@
     "neighborhood": "Mitte",
     "address": "Turmstr. 59, 10551",
     "google_maps_url": "",
-    "latitude": 52.5275057,
-    "longitude": 13.3294408,
+    "latitude": 52.5274898,
+    "longitude": 13.3295892,
     "type": "Store",
     "changing_table_location": [],
     "supplies_available": [
@@ -10648,8 +10648,8 @@
     "neighborhood": "Friedrichshain",
     "address": "Rigaer Str. 71 A, 10247",
     "google_maps_url": "",
-    "latitude": 52.5166416,
-    "longitude": 13.4636425,
+    "latitude": 52.5163742,
+    "longitude": 13.4651031,
     "type": "Institution",
     "changing_table_location": [
       "mixed restroom"
@@ -10769,8 +10769,8 @@
     "neighborhood": "Kreuzberg",
     "address": "Bergmannstraße 26, 10961 Berlin",
     "google_maps_url": "",
-    "latitude": 52.4888292,
-    "longitude": 13.3950244,
+    "latitude": 52.4888555,
+    "longitude": 13.3950143,
     "type": "Restaurant",
     "changing_table_location": [
       "women's restroom"
@@ -10805,8 +10805,8 @@
     "neighborhood": "",
     "address": "C/ d'Eugènia Viñes, 225, Poblats Marítims, 46011",
     "google_maps_url": "https://www.google.com/maps/place/Mercabanyal/@39.4720579,-0.3282895,17z/data=!3m2!4b1!5s0xd60486f19f5d22d:0xbe0930f7888972ee!4m6!3m5!1s0xd6049966e589e63:0xf623358e3f6c0fd2!8m2!3d39.4720579!4d-0.3257146!16s%2Fg%2F11h7jcbj99?entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D",
-    "latitude": 39.4720628,
-    "longitude": -0.325863,
+    "latitude": 39.4720498,
+    "longitude": -0.3257155,
     "type": "Restaurant",
     "changing_table_location": [
       "mixed restroom"
@@ -10998,8 +10998,8 @@
     "neighborhood": "Mitte",
     "address": "Friedrichstr. 90, 10117",
     "google_maps_url": "",
-    "latitude": 52.5185848,
-    "longitude": 13.3887157,
+    "latitude": 52.518369,
+    "longitude": 13.3890173,
     "type": "Bookstore",
     "changing_table_location": [
       "women's restroom"
@@ -11126,8 +11126,8 @@
     "neighborhood": "Kreuzberg",
     "address": "Eisenbahnstraße 48, 10997",
     "google_maps_url": "",
-    "latitude": 52.5010414,
-    "longitude": 13.4310567,
+    "latitude": 52.501113,
+    "longitude": 13.4311228,
     "type": "Café",
     "changing_table_location": [
       "women's restroom"
@@ -11212,8 +11212,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Raumerstr. 9, 10437",
     "google_maps_url": "",
-    "latitude": 52.5428261,
-    "longitude": 13.418085,
+    "latitude": 52.5428202,
+    "longitude": 13.4181412,
     "type": "Café",
     "changing_table_location": [
       "women's restroom"
@@ -11340,8 +11340,8 @@
     "neighborhood": "Lichtenberg",
     "address": "Am Tierpark 39, 10319",
     "google_maps_url": "",
-    "latitude": 52.4983706,
-    "longitude": 13.5231322,
+    "latitude": 52.4987373,
+    "longitude": 13.5226963,
     "type": "Zoo",
     "changing_table_location": [
       "women's restroom"
@@ -11419,8 +11419,8 @@
     "neighborhood": "Neukölln",
     "address": "Hermannstraße 211, 12049",
     "google_maps_url": "",
-    "latitude": 52.4778569,
-    "longitude": 13.4263351,
+    "latitude": 52.4778249,
+    "longitude": 13.4263721,
     "type": "Bakery",
     "changing_table_location": [
       "mixed restroom"
@@ -11455,8 +11455,8 @@
     "neighborhood": "Neukölln",
     "address": "Elsenstr. 52, 12059",
     "google_maps_url": "",
-    "latitude": 52.4857969,
-    "longitude": 13.4487568,
+    "latitude": 52.4859986,
+    "longitude": 13.4482936,
     "type": "Bakery",
     "changing_table_location": [
       "hallway"
@@ -11936,8 +11936,8 @@
     "neighborhood": "",
     "address": "Ernstmeierstraße 17, 32052 Herford",
     "google_maps_url": "",
-    "latitude": 52.1033915,
-    "longitude": 8.6931038,
+    "latitude": 52.1033355,
+    "longitude": 8.692566,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -11977,8 +11977,8 @@
     "neighborhood": "",
     "address": "Zörbiger Str. 17, 06188",
     "google_maps_url": "",
-    "latitude": 51.5370802,
-    "longitude": 12.1600728,
+    "latitude": 51.5346036,
+    "longitude": 12.1600129,
     "type": "Bakery",
     "changing_table_location": [
       "mixed restroom"
@@ -12322,8 +12322,8 @@
     "neighborhood": "Charlottenburg-Wilmersdorf",
     "address": "Giesebrechtstraße 15, 10629",
     "google_maps_url": "",
-    "latitude": 52.5018681,
-    "longitude": 13.3105132,
+    "latitude": 52.5017702,
+    "longitude": 13.3106157,
     "type": "Restaurant",
     "changing_table_location": [
       "wheelchair restroom"
@@ -12430,8 +12430,8 @@
     "neighborhood": "",
     "address": "Heiligenthaler Str. 1, 21335",
     "google_maps_url": "",
-    "latitude": 53.2137657,
-    "longitude": 10.3602338,
+    "latitude": 53.2137133,
+    "longitude": 10.3601178,
     "type": "Park",
     "changing_table_location": [],
     "supplies_available": [],
@@ -13342,8 +13342,8 @@
     "neighborhood": "Steglitz-Zehlendorf",
     "address": "Am Großen Wannsee 56-58",
     "google_maps_url": "",
-    "latitude": 52.4342898,
-    "longitude": 13.1629439,
+    "latitude": 52.4252507,
+    "longitude": 13.1612704,
     "type": "Museum",
     "changing_table_location": [
       "women's restroom"
@@ -13538,8 +13538,8 @@
     "neighborhood": "Friedrichshain",
     "address": "Gabriel-Max-Straße 2, 10245",
     "google_maps_url": "",
-    "latitude": 52.5097902,
-    "longitude": 13.4581776,
+    "latitude": 52.5097614,
+    "longitude": 13.4581539,
     "type": "Restaurant",
     "changing_table_location": [
       "wheelchair restroom"
@@ -13580,8 +13580,8 @@
     "neighborhood": "Neukölln",
     "address": "Wildenbruchstr. 86, 12045",
     "google_maps_url": "",
-    "latitude": 52.4830906,
-    "longitude": 13.4417527,
+    "latitude": 52.4831376,
+    "longitude": 13.4418549,
     "type": "Café",
     "changing_table_location": [
       "wheelchair restroom"
@@ -13734,8 +13734,8 @@
     "neighborhood": "Neukölln",
     "address": "Fontanestraße 32, 12049",
     "google_maps_url": "",
-    "latitude": 52.4817319,
-    "longitude": 13.4212137,
+    "latitude": 52.4818162,
+    "longitude": 13.4212116,
     "type": "Café",
     "changing_table_location": [
       "women's restroom"
@@ -13772,8 +13772,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Dunckerstraße 12, 10437",
     "google_maps_url": "",
-    "latitude": 52.5426392,
-    "longitude": 13.4211448,
+    "latitude": 52.5426903,
+    "longitude": 13.4211541,
     "type": "Café",
     "changing_table_location": [
       "mixed restroom"
@@ -13813,8 +13813,8 @@
     "neighborhood": "Charlottenburg-Wilmersdorf",
     "address": "Kantstraße 17, 10623",
     "google_maps_url": "",
-    "latitude": 52.5060585,
-    "longitude": 13.3247627,
+    "latitude": 52.5058908,
+    "longitude": 13.3255852,
     "type": "Mall",
     "changing_table_location": [
       "women's restroom",
@@ -13973,9 +13973,9 @@
     "country": "Germany",
     "neighborhood": "",
     "address": "Buchkrenerstr 1, 52062",
-    "google_maps_url": "",
-    "latitude": null,
-    "longitude": null,
+    "google_maps_url": "https://www.google.com/maps/place/Mayersche+Aachen/@50.7751402,6.0838295,17z/data=!3m1!4b1!4m6!3m5!1s0x47c0996358972b07:0x22d00224010aa263!8m2!3d50.7751368!4d6.0864044!16s%2Fg%2F1td0xm0l?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": 50.7751402,
+    "longitude": 6.0838295,
     "type": "Bookstore",
     "changing_table_location": [
       "dedicated room"
@@ -14090,8 +14090,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Florastraße 27, 13187",
     "google_maps_url": "",
-    "latitude": 52.5653609,
-    "longitude": 13.4041146,
+    "latitude": 52.5653887,
+    "longitude": 13.4038976,
     "type": "Restaurant",
     "changing_table_location": [
       "women's restroom"
@@ -14168,8 +14168,8 @@
     "neighborhood": "Lichtenberg",
     "address": "Landsberger Allee 117, 10407",
     "google_maps_url": "",
-    "latitude": 52.5289677,
-    "longitude": 13.4564947,
+    "latitude": 52.5290131,
+    "longitude": 13.4566633,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -14357,9 +14357,9 @@
     "country": "Germany",
     "neighborhood": "",
     "address": "BAB2, Schafstrift, 31749",
-    "google_maps_url": "",
-    "latitude": null,
-    "longitude": null,
+    "google_maps_url": "https://www.google.com/maps/place/Serways+Rastst%C3%A4tte+Schafstrift+Nord/@52.2581707,9.3048933,17z/data=!3m1!4b1!4m6!3m5!1s0x47ba80d624942d6b:0x4c739706301cc86a!8m2!3d52.2581674!4d9.3074682!16s%2Fg%2F11g69_gpc_?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": 52.2581707,
+    "longitude": 9.3048933,
     "type": "Restaurant",
     "changing_table_location": [
       "dedicated room"
@@ -14401,8 +14401,8 @@
     "neighborhood": "",
     "address": "Mindener Str. 22, 32547",
     "google_maps_url": "",
-    "latitude": 52.2134144,
-    "longitude": 8.8118059,
+    "latitude": 52.2134276,
+    "longitude": 8.8112954,
     "type": "Mall",
     "changing_table_location": [
       "dedicated room"
@@ -14437,8 +14437,8 @@
     "neighborhood": "",
     "address": "Mindener Straße 22, 32547",
     "google_maps_url": "",
-    "latitude": 52.2134276,
-    "longitude": 8.8112954,
+    "latitude": 52.2131725,
+    "longitude": 8.8116285,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -14599,8 +14599,8 @@
     "neighborhood": "Mitte",
     "address": "Litfaß-Platz 1, 10178",
     "google_maps_url": "",
-    "latitude": 52.5218041,
-    "longitude": 13.4035735,
+    "latitude": 52.5218811,
+    "longitude": 13.4034519,
     "type": "Restaurant",
     "changing_table_location": [
       "wheelchair restroom"
@@ -14635,8 +14635,8 @@
     "neighborhood": "Neukölln",
     "address": "Weichselstraße 33-36, 12045",
     "google_maps_url": "",
-    "latitude": 52.4856332,
-    "longitude": 13.4347487,
+    "latitude": 52.488479,
+    "longitude": 13.4384913,
     "type": "Public toilet",
     "changing_table_location": [
       "mixed restroom"
@@ -14797,8 +14797,8 @@
     "neighborhood": "Mitte",
     "address": "Schloßpl. 1, 10178",
     "google_maps_url": "",
-    "latitude": 52.5172152,
-    "longitude": 13.4007352,
+    "latitude": 52.5152614,
+    "longitude": 13.4019087,
     "type": "Museum",
     "changing_table_location": [
       "wheelchair restroom",
@@ -14881,8 +14881,8 @@
     "neighborhood": "Kreuzberg",
     "address": "Paul-Lincke-Ufer 17, 10999",
     "google_maps_url": "",
-    "latitude": 52.4933415,
-    "longitude": 13.430955,
+    "latitude": 52.4933018,
+    "longitude": 13.4311,
     "type": "Café",
     "changing_table_location": [
       "mixed restroom",
@@ -15077,8 +15077,8 @@
     "neighborhood": "Neukölln",
     "address": "Hermannstraße 158a",
     "google_maps_url": "",
-    "latitude": 52.4674037,
-    "longitude": 13.4318832,
+    "latitude": 52.4671065,
+    "longitude": 13.4318289,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -15118,8 +15118,8 @@
     "neighborhood": "Friedrichshain",
     "address": "Tamara-Danz-Straße 11, 10243",
     "google_maps_url": "",
-    "latitude": 52.5060486,
-    "longitude": 13.4466594,
+    "latitude": 52.5057401,
+    "longitude": 13.4457661,
     "type": "Mall",
     "changing_table_location": [
       "hallway"
@@ -15237,8 +15237,8 @@
     "neighborhood": "Kreuzberg",
     "address": "Bergmannstraße 102, 10961",
     "google_maps_url": "",
-    "latitude": 52.4902136,
-    "longitude": 13.3894644,
+    "latitude": 52.4899098,
+    "longitude": 13.389355,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -15471,8 +15471,8 @@
     "neighborhood": "Friedrichshain",
     "address": "Rigaer Straße 67",
     "google_maps_url": "",
-    "latitude": 52.5158676,
-    "longitude": 13.4686052,
+    "latitude": 52.5159393,
+    "longitude": 13.4684513,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -15512,8 +15512,8 @@
     "neighborhood": "",
     "address": "Avenida Engenheiro Duarte Pacheco",
     "google_maps_url": "",
-    "latitude": 38.724605,
-    "longitude": -9.1585845,
+    "latitude": 38.7222977,
+    "longitude": -9.1708663,
     "type": "Mall",
     "changing_table_location": [
       "mixed restroom"
@@ -15701,8 +15701,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Florastraße 27, 13187",
     "google_maps_url": "",
-    "latitude": 52.5653609,
-    "longitude": 13.4041146,
+    "latitude": 52.5653887,
+    "longitude": 13.4038976,
     "type": "Café",
     "changing_table_location": [
       "mixed restroom"
@@ -15973,8 +15973,8 @@
     "neighborhood": "",
     "address": "11 Rue Notre Dame, 2240 Ville-Haute Luxembourg",
     "google_maps_url": "https://www.google.com/maps/place/Parking+Wilhelmsplatz/@49.6102956,6.1275458,17z/data=!3m1!4b1!4m6!3m5!1s0x47954959fbeae413:0x2b0009f9dd43eaff!8m2!3d49.6102956!4d6.1301207!16s%2Fg%2F11nfrt9xqz?entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D",
-    "latitude": 49.6099311,
-    "longitude": 6.130137,
+    "latitude": 49.6099031,
+    "longitude": 6.1302068,
     "type": "Public toilet",
     "changing_table_location": [
       "dedicated room"
@@ -16222,8 +16222,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Schönhauser Allee 12, 10119",
     "google_maps_url": "",
-    "latitude": 52.530919,
-    "longitude": 13.4121507,
+    "latitude": 52.5308311,
+    "longitude": 13.412464,
     "type": "Restaurant",
     "changing_table_location": [
       "mixed restroom"
@@ -16261,8 +16261,8 @@
     "neighborhood": "Charlottenburg-Wilmersdorf",
     "address": "Wilmersdorfer Str. 117, 10627",
     "google_maps_url": "",
-    "latitude": 52.50754,
-    "longitude": 13.3066375,
+    "latitude": 52.507552,
+    "longitude": 13.3066498,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -16430,8 +16430,8 @@
     "neighborhood": "Treptow-Köpenick",
     "address": "Elsenstraße 109, 12435",
     "google_maps_url": "",
-    "latitude": 52.4900205,
-    "longitude": 13.4558231,
+    "latitude": 52.4901146,
+    "longitude": 13.4558556,
     "type": "Restaurant",
     "changing_table_location": [
       "women's restroom",
@@ -16509,9 +16509,9 @@
     "country": "Netherlands",
     "neighborhood": "",
     "address": "Sternweg 2A, 3898 LJ",
-    "google_maps_url": "",
-    "latitude": null,
-    "longitude": null,
+    "google_maps_url": "https://www.google.com/maps/place/Hans+%26+Gretel+pancake+house/@52.4017481,5.6098924,17z/data=!3m2!4b1!5s0x47c62e03afc16ad3:0x8f28e4d38ef14ce5!4m6!3m5!1s0x47c62e1ca32eb2c1:0x488bb51430204f2e!8m2!3d52.4017449!4d5.6124673!16s%2Fg%2F12qf8pkn2?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": 52.4017481,
+    "longitude": 5.6098924,
     "type": "Restaurant",
     "changing_table_location": [
       "women's restroom"
@@ -16660,8 +16660,8 @@
     "neighborhood": "Mitte",
     "address": "Chausseestraße 40, 10115",
     "google_maps_url": "",
-    "latitude": 52.5337675,
-    "longitude": 13.3793608,
+    "latitude": 52.5337647,
+    "longitude": 13.3794254,
     "type": "Store",
     "changing_table_location": [
       "mixed restroom"
@@ -16898,9 +16898,9 @@
     "country": "Greece",
     "neighborhood": "",
     "address": "Leof. Knosou 329",
-    "google_maps_url": "",
-    "latitude": null,
-    "longitude": null,
+    "google_maps_url": "https://www.google.com/maps/place/Pasiphae+Restaurant/@35.3008833,25.1573704,17z/data=!3m2!4b1!5s0x149a5916b82023ed:0x47e57206e2255c03!4m6!3m5!1s0x149a5916b7e92fbd:0xcc50bacf25189f02!8m2!3d35.3008789!4d25.1599453!16s%2Fg%2F11cnbsx4wl?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": 35.3008833,
+    "longitude": 25.1573704,
     "type": "Restaurant",
     "changing_table_location": [
       "mixed restroom"
@@ -16976,8 +16976,8 @@
     "neighborhood": "Neukölln",
     "address": "Lenaustraße 4, 12047",
     "google_maps_url": "",
-    "latitude": 52.4899283,
-    "longitude": 13.4252308,
+    "latitude": 52.4899073,
+    "longitude": 13.4251285,
     "type": "Café",
     "changing_table_location": [],
     "supplies_available": [],
@@ -17050,8 +17050,8 @@
     "neighborhood": "Friedrichshain",
     "address": "Rummelsburger Seeblick 1, 10317",
     "google_maps_url": "",
-    "latitude": 52.5017674,
-    "longitude": 13.4703165,
+    "latitude": 52.5019576,
+    "longitude": 13.4704589,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -17135,8 +17135,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Dunckerstraße 72, 10437",
     "google_maps_url": "",
-    "latitude": 52.5442346,
-    "longitude": 13.4220906,
+    "latitude": 52.544327,
+    "longitude": 13.4221772,
     "type": "Café",
     "changing_table_location": [],
     "supplies_available": [
@@ -17208,8 +17208,8 @@
     "neighborhood": "Tempelhof-Schöneberg",
     "address": "Potsdamer Str. 203, 10783",
     "google_maps_url": "",
-    "latitude": 52.4914835,
-    "longitude": 13.3611765,
+    "latitude": 52.4916208,
+    "longitude": 13.3610775,
     "type": "Restaurant",
     "changing_table_location": [],
     "supplies_available": [],
@@ -17430,8 +17430,8 @@
     "neighborhood": "Friedrichshain",
     "address": "Glasbläserallee 25, 10245 Berlin",
     "google_maps_url": "",
-    "latitude": 52.4987096,
-    "longitude": 13.469097,
+    "latitude": 52.4986608,
+    "longitude": 13.4690444,
     "type": "Restaurant",
     "changing_table_location": [
       "wheelchair restroom"
@@ -17505,9 +17505,9 @@
     "country": "Brazil",
     "neighborhood": "",
     "address": "Acesso Auto Estrada 606, 95520-000",
-    "google_maps_url": "",
-    "latitude": null,
-    "longitude": null,
+    "google_maps_url": "google.com/maps/place/Pastelaria+Litoral+2/@-29.9050607,-50.2781113,16z/data=!4m10!1m2!2m1!1spastelaria+litoral+osorio!3m6!1s0x951868a8ed8416e9:0x1f9dd6e6c27e2e89!8m2!3d-29.9015637!4d-50.2745727!15sChlwYXN0ZWxhcmlhIGxpdG9yYWwgb3NvcmlvWhsiGXBhc3RlbGFyaWEgbGl0b3JhbCBvc29yaW-SARRicmF6aWxpYW5fcGFzdGVsYXJpYZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyNXdkVmt5ZUhSaGFtUkhVbGMxY21OcmFETmlha294WkZkemVWUXhSUkFC4AEA-gEECAAQRw!16s%2Fg%2F11bydkmhn3?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": -29.9050607,
+    "longitude": -50.2781113,
     "type": "Café",
     "changing_table_location": [
       "women's restroom"
@@ -17544,8 +17544,8 @@
     "neighborhood": "Lichtenberg",
     "address": "Einbecker Str. 119, 10315 Berlin",
     "google_maps_url": "",
-    "latitude": 52.5057342,
-    "longitude": 13.5135667,
+    "latitude": 52.505784,
+    "longitude": 13.5135413,
     "type": "Bakery",
     "changing_table_location": [
       "women's restroom"
@@ -17654,8 +17654,8 @@
     "neighborhood": "Mitte",
     "address": "Heidestraße 40, 10557",
     "google_maps_url": "",
-    "latitude": 52.5328215,
-    "longitude": 13.3655968,
+    "latitude": 52.5327256,
+    "longitude": 13.3656843,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -17736,8 +17736,8 @@
     "neighborhood": "",
     "address": "Webergasse 1, 01067",
     "google_maps_url": "",
-    "latitude": 51.0482265,
-    "longitude": 13.7358149,
+    "latitude": 51.0481457,
+    "longitude": 13.735656,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -17982,8 +17982,8 @@
     "neighborhood": "Treptow-Köpenick",
     "address": "Bölschestraße 25, 12587",
     "google_maps_url": "",
-    "latitude": 52.4499026,
-    "longitude": 13.6249229,
+    "latitude": 52.4499782,
+    "longitude": 13.6249212,
     "type": "Ice cream shop",
     "changing_table_location": [
       "hallway"
@@ -18124,8 +18124,8 @@
     "neighborhood": "Treptow-Köpenick",
     "address": "Rummelsburger Str. 16, 12459",
     "google_maps_url": "",
-    "latitude": 52.4692855,
-    "longitude": 13.5123692,
+    "latitude": 52.4684729,
+    "longitude": 13.513063,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -18292,8 +18292,8 @@
     "neighborhood": "Tempelhof-Schöneberg",
     "address": "Chamissopl. 7, 10965",
     "google_maps_url": "",
-    "latitude": 52.4881536,
-    "longitude": 13.3918234,
+    "latitude": 52.4881298,
+    "longitude": 13.3917754,
     "type": "Café",
     "changing_table_location": [
       "mixed restroom"
@@ -18374,8 +18374,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Schönhauser Allee 12, 10119",
     "google_maps_url": "",
-    "latitude": 52.530919,
-    "longitude": 13.4121507,
+    "latitude": 52.5308311,
+    "longitude": 13.412464,
     "type": "Restaurant",
     "changing_table_location": [
       "dedicated room"
@@ -18452,8 +18452,8 @@
     "neighborhood": "",
     "address": "Rua do 4 de Infantaria 53C, 1350-243",
     "google_maps_url": "",
-    "latitude": 38.7188179,
-    "longitude": -9.1648577,
+    "latitude": 38.7201818,
+    "longitude": -9.1648956,
     "type": "Café",
     "changing_table_location": [
       "dedicated room"
@@ -18746,8 +18746,8 @@
     "neighborhood": "Kreuzberg",
     "address": "Pücklerstraße 34, 10997",
     "google_maps_url": "",
-    "latitude": 52.5023563,
-    "longitude": 13.4310276,
+    "latitude": 52.5023626,
+    "longitude": 13.4311096,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -18870,8 +18870,8 @@
     "neighborhood": "Mitte",
     "address": "Henriette-Herz-Platz 4, 10178",
     "google_maps_url": "",
-    "latitude": 52.5223932,
-    "longitude": 13.4029576,
+    "latitude": 52.5223549,
+    "longitude": 13.4028498,
     "type": "Store",
     "changing_table_location": [
       "sales area"
@@ -19331,8 +19331,8 @@
     "neighborhood": "Pankow-Prenzlauerberg",
     "address": "Schönhauser Allee 140a, 10437",
     "google_maps_url": "",
-    "latitude": 52.5420954,
-    "longitude": 13.4120455,
+    "latitude": 52.5485365,
+    "longitude": 13.4133854,
     "type": "Restaurant",
     "changing_table_location": [
       "wheelchair restroom"
@@ -19537,8 +19537,8 @@
     "neighborhood": "Neukölln",
     "address": "Donaustraße 84, 12043",
     "google_maps_url": "",
-    "latitude": 52.479073,
-    "longitude": 13.4415376,
+    "latitude": 52.4791184,
+    "longitude": 13.4414675,
     "type": "Café",
     "changing_table_location": [
       "mixed restroom"
